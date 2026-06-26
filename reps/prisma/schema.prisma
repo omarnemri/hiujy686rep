@@ -1,0 +1,379 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id              String    @id @default(cuid())
+  email           String    @unique
+  username        String    @unique
+  displayName     String
+  password        String
+  avatar          String?
+  banner          String?
+  bio             String?
+  role            UserRole  @default(USER)
+  isVerified      Boolean   @default(false)
+  isActive        Boolean   @default(true)
+  isBanned        Boolean   @default(false)
+  banReason       String?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  videos          Video[]
+  comments        Comment[]
+  likes           Like[]
+  subscriptions   Subscription[] @relation("Subscriber")
+  subscribers     Subscription[] @relation("Channel")
+  notifications   Notification[] @relation("NotificationRecipient")
+  notifTriggered  Notification[] @relation("NotificationTrigger")
+  watchHistory    WatchHistory[]
+  playlists       Playlist[]
+  reports         Report[]
+  sessions        Session[]
+  supportTickets  SupportTicket[]
+  ticketMessages  TicketMessage[]
+}
+
+enum UserRole {
+  USER
+  CREATOR
+  MODERATOR
+  ADMIN
+  SUPER_ADMIN
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  userId    String
+  token     String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Video {
+  id              String          @id @default(cuid())
+  title           String
+  description     String?
+  thumbnailUrl    String?
+  videoUrl        String?
+  duration        Int?
+  views           Int             @default(0)
+  status          VideoStatus     @default(PROCESSING)
+  visibility      VideoVisibility @default(PUBLIC)
+  category        String?
+  tags            String[]
+  isAgeRestricted Boolean         @default(false)
+  allowComments   Boolean         @default(true)
+  allowSharing    Boolean         @default(true)
+  isFeatured      Boolean         @default(false)
+  createdAt       DateTime        @default(now())
+  updatedAt       DateTime        @updatedAt
+  publishedAt     DateTime?
+
+  authorId        String
+  author          User            @relation(fields: [authorId], references: [id], onDelete: Cascade)
+
+  comments        Comment[]
+  likes           Like[]
+  watchHistory    WatchHistory[]
+  playlists       PlaylistItem[]
+  moderation      ModerationReport?
+  notifications   Notification[]
+  reports         Report[]
+}
+
+enum VideoStatus {
+  UPLOADING
+  PROCESSING
+  PUBLISHED
+  REJECTED
+  REMOVED
+  DRAFT
+}
+
+enum VideoVisibility {
+  PUBLIC
+  UNLISTED
+  PRIVATE
+}
+
+model Comment {
+  id        String    @id @default(cuid())
+  content   String
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+  isPinned  Boolean   @default(false)
+  isDeleted Boolean   @default(false)
+
+  authorId  String
+  author    User      @relation(fields: [authorId], references: [id], onDelete: Cascade)
+
+  videoId   String
+  video     Video     @relation(fields: [videoId], references: [id], onDelete: Cascade)
+
+  parentId  String?
+  parent    Comment?  @relation("CommentReplies", fields: [parentId], references: [id])
+  replies   Comment[] @relation("CommentReplies")
+
+  likes     Like[]
+}
+
+model Like {
+  id        String    @id @default(cuid())
+  type      LikeType  @default(LIKE)
+  createdAt DateTime  @default(now())
+
+  userId    String
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  videoId   String?
+  video     Video?    @relation(fields: [videoId], references: [id], onDelete: Cascade)
+
+  commentId String?
+  comment   Comment?  @relation(fields: [commentId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, videoId])
+  @@unique([userId, commentId])
+}
+
+enum LikeType {
+  LIKE
+  DISLIKE
+}
+
+model Subscription {
+  id            String   @id @default(cuid())
+  createdAt     DateTime @default(now())
+  notifications Boolean  @default(true)
+
+  subscriberId  String
+  subscriber    User     @relation("Subscriber", fields: [subscriberId], references: [id], onDelete: Cascade)
+
+  channelId     String
+  channel       User     @relation("Channel", fields: [channelId], references: [id], onDelete: Cascade)
+
+  @@unique([subscriberId, channelId])
+}
+
+model Notification {
+  id            String           @id @default(cuid())
+  type          NotificationType
+  message       String
+  isRead        Boolean          @default(false)
+  createdAt     DateTime         @default(now())
+  metadata      Json?
+
+  recipientId   String
+  recipient     User             @relation("NotificationRecipient", fields: [recipientId], references: [id], onDelete: Cascade)
+
+  triggeredById String?
+  triggeredBy   User?            @relation("NotificationTrigger", fields: [triggeredById], references: [id], onDelete: SetNull)
+
+  videoId       String?
+  video         Video?           @relation(fields: [videoId], references: [id], onDelete: Cascade)
+}
+
+enum NotificationType {
+  NEW_VIDEO
+  NEW_COMMENT
+  NEW_LIKE
+  NEW_SUBSCRIBER
+  VIDEO_APPROVED
+  VIDEO_REJECTED
+  SYSTEM
+}
+
+model WatchHistory {
+  id        String   @id @default(cuid())
+  watchedAt DateTime @default(now())
+  progress  Int      @default(0)
+
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  videoId   String
+  video     Video    @relation(fields: [videoId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, videoId])
+}
+
+model Playlist {
+  id          String   @id @default(cuid())
+  title       String
+  description String?
+  isPublic    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  authorId    String
+  author      User     @relation(fields: [authorId], references: [id], onDelete: Cascade)
+
+  items       PlaylistItem[]
+}
+
+model PlaylistItem {
+  id         String   @id @default(cuid())
+  position   Int
+  addedAt    DateTime @default(now())
+
+  playlistId String
+  playlist   Playlist @relation(fields: [playlistId], references: [id], onDelete: Cascade)
+
+  videoId    String
+  video      Video    @relation(fields: [videoId], references: [id], onDelete: Cascade)
+
+  @@unique([playlistId, videoId])
+}
+
+model ModerationReport {
+  id               String           @id @default(cuid())
+  status           ModerationStatus @default(PENDING)
+  aiScore          Float?
+  violationTypes   String[]
+  violationDetails Json?
+  autoAction       String?
+  reviewedAt       DateTime?
+  reviewNotes      String?
+  createdAt        DateTime         @default(now())
+  updatedAt        DateTime         @updatedAt
+
+  videoId          String           @unique
+  video            Video            @relation(fields: [videoId], references: [id], onDelete: Cascade)
+
+  reviewedById     String?
+}
+
+enum ModerationStatus {
+  PENDING
+  APPROVED
+  REJECTED
+  NEEDS_REVIEW
+  APPEALED
+}
+
+model ModerationLog {
+  id           String   @id @default(cuid())
+  action       String
+  details      Json?
+  createdAt    DateTime @default(now())
+  moderatorId  String?
+  videoId      String?
+  targetUserId String?
+}
+
+model Report {
+  id          String       @id @default(cuid())
+  reason      ReportReason
+  description String?
+  status      ReportStatus @default(PENDING)
+  createdAt   DateTime     @default(now())
+  resolvedAt  DateTime?
+
+  reporterId  String
+  reporter    User         @relation(fields: [reporterId], references: [id], onDelete: Cascade)
+
+  videoId     String?
+  video       Video?       @relation(fields: [videoId], references: [id], onDelete: Cascade)
+}
+
+enum ReportReason {
+  SPAM
+  VIOLENCE
+  SEXUAL_CONTENT
+  HATE_SPEECH
+  MISINFORMATION
+  COPYRIGHT
+  OTHER
+}
+
+enum ReportStatus {
+  PENDING
+  REVIEWING
+  RESOLVED
+  DISMISSED
+}
+
+model AdminLog {
+  id           String   @id @default(cuid())
+  adminId      String
+  adminName    String
+  action       String
+  category     String
+  targetId     String?
+  targetType   String?
+  targetName   String?
+  details      Json?
+  ipAddress    String?
+  createdAt    DateTime @default(now())
+}
+
+model SupportTicket {
+  id          String        @id @default(cuid())
+  subject     String
+  category    TicketCategory
+  status      TicketStatus  @default(OPEN)
+  priority    TicketPriority @default(NORMAL)
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+  closedAt    DateTime?
+
+  userId      String
+  user        User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  assignedToId String?
+
+  messages    TicketMessage[]
+}
+
+model TicketMessage {
+  id           String        @id @default(cuid())
+  content      String
+  isAdminReply Boolean       @default(false)
+  createdAt    DateTime      @default(now())
+
+  ticketId     String
+  ticket       SupportTicket @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+
+  authorId     String
+  author       User          @relation(fields: [authorId], references: [id], onDelete: Cascade)
+}
+
+enum TicketCategory {
+  GENERAL
+  BUG_REPORT
+  ACCOUNT_ISSUE
+  CONTENT_ISSUE
+  APPEAL_BAN
+  VERIFICATION_REQUEST
+  ACCOUNT_RECOVERY
+  OTHER
+}
+
+enum TicketStatus {
+  OPEN
+  PENDING
+  ANSWERED
+  CLOSED
+}
+
+enum TicketPriority {
+  LOW
+  NORMAL
+  HIGH
+  URGENT
+}
+
+model PlatformSetting {
+  id        String   @id @default(cuid())
+  key       String   @unique
+  value     String
+  type      String   @default("string")
+  label     String
+  category  String   @default("general")
+  updatedAt DateTime @updatedAt
+}

@@ -1,0 +1,31 @@
+
+> reps@0.1.0 dev
+> next dev --port 5000
+
+[1G[0K[1m[38;2;173;127;168m▲ Next.js 16.2.9[39m[22m (Turbopack)
+- Local:         http://localhost:5000
+- Network:       http://172.24.0.2:5000
+[32m[1m✓[22m[39m Ready in 349ms
+[33m[1m⚠[22m[39m turbopack.root should be absolute, using: /home/runner/workspace/reps
+- Experiments (use with caution):
+  · serverActions
+
+[31m[1m⨯[22m[39m TypeError: adapterFn is not a function
+    at [3mignore-listed frames[23m
+[31m[1m⨯[22m[39m Error: Failed to load external module @swc/helpers-40251da487f9bdca/_/_interop_require_default: Error: Cannot find module '@swc/helpers-40251da487f9bdca/_/_interop_require_default'
+Require stack:
+- /home/runner/workspace/reps/.next/dev/server/chunks/ssr/[root-of-the-server]__1xfmxje._.js
+- /home/runner/workspace/reps/.next/dev/server/chunks/ssr/[turbopack]_runtime.js
+- /home/runner/workspace/reps/.next/dev/server/pages/_document.js
+- /home/runner/workspace/reps/node_modules/next/dist/server/require.js
+- /home/runner/workspace/reps/node_modules/next/dist/server/load-components.js
+- /home/runner/workspace/reps/node_modules/next/dist/build/utils.js
+- /home/runner/workspace/reps/node_modules/next/dist/server/lib/router-utils/setup-dev-bundler.js
+- /home/runner/workspace/reps/node_modules/next/dist/server/lib/router-server.js
+- /home/runner/workspace/reps/node_modules/next/dist/server/lib/start-server.js
+    at module evaluation (.next/dev/server/chunks/ssr/[root-of-the-server]__1xfmxje._.js:28:35)
+    at Object.<anonymous> (.next/dev/server/pages/_document.js:3:3)
+SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+[?25h
+[1G[0K⠙[1G[0K

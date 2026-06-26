@@ -1,0 +1,30 @@
+/reset-ui
+
+Complete and Radical architectural overhaul. The goal is to build an entirely new frontend interface from the ground up that is vastly superior to YouTube in terms of layout, visual hierarchy, aesthetic quality, and B2B utility. We are not just re-styling; we are restructuring the entire user experience.
+
+Execute the following specific, high-end visual and structural changes to create a state-of-the-art cinematic B2B SaaS video platform:
+
+1. Layout & Grid Transformation:
+   - Completely reject the YouTube-style grid.
+   - Implement a new, highly optimized "data-dense yet beautiful" dashboard grid system using Tailwind CSS CSS Grid/Flexbox. Use `gap-6` to `gap-10` for generous, modern spacing.
+
+2. A New World of Visual Aesthetics (Sleek B2B Dark Mode):
+   - Replace all existing color tints with a deep, neutral corporate palette (Background: `bg-zinc-950`, Panel Backgrounds: `bg-zinc-900/60`, Fine Borders: `border-zinc-800/80`).
+   - Use ultra-thin, low-contrast subtle dividers to define space, rather than heavy background blocks.
+
+3. Cutting-Edge Dynamic Glow Effects:
+   - Implement the "Advanced Ambient Video Glow" on all video elements. Each video thumbnail (and future video players) must be wrapped in a container that dynamically casts a very subtle, diffused glow of its underlying color palette onto the surrounding UI. Use absolute positioning with `blur-3xl opacity-15` for a sophisticated, non-distracting cinematic effect.
+
+4. Executive Component Redesign:
+   - Redesign the Sidebar: Change from heavy icons to minimal text-based navigation. Indicate the active state with a clean, sharp, single-pixel vertical border on the left (`border-l border-indigo-600`) and a subtle weight change.
+   - Completely rebuild Video Cards: Enforce a perfect 16:9 cinematic aspect ratio. Make video duration a tiny, sharp overlay in the bottom-right corner (`bg-black/70 text-zinc-300 text-[10px] tracking-wider px-2 py-0.5 rounded-sm`).
+   - Header & Search: Redesign the search bar into a sleek, minimal, low-profile component that integrates seamlessly, removing all rounded capsule bulky designs.
+
+5. Top-Tier Typography and Radii:
+   - Set the default typeface to a clean, geometric sans-serif (Inter or system-sans).
+   - Eradicate ALL excessive rounded corners and pill shapes. Implement a strict system-wide maximum `rounded-md` or `rounded-lg` (6px-8px) for a sharp, executive-level finish.
+
+6. Layout Spacing Refinement:
+   - Implement deep padding and layout configurations (`gap-6`, `gap-8`, `gap-10`) to provide significant visual space, ensuring a true B2B executive dashboard feel.
+
+This must be a completely new front end, built for beauty and extreme practicality. Do not perform small updates; execute a complete visual restart of the interface.

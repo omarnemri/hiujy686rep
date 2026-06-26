@@ -1,0 +1,148 @@
+You are a Senior Full-Stack Engineer.
+
+Do NOT explain your plan.
+Do NOT ask for confirmation.
+Modify the project directly.
+
+Your goal is to fix all the issues below until they are fully working.
+
+==================================================
+1. PROFILE PICTURE BUG
+==================================================
+
+There is a serious bug.
+
+When a user uploads a profile picture, the upload succeeds, but the avatar does not appear.
+
+Fix the entire avatar system.
+
+Requirements:
+
+- Save the avatar correctly in the database.
+- Save the image correctly in storage.
+- Update the user profile.
+- Display the avatar immediately after upload.
+- No page refresh required.
+
+The profile picture MUST automatically appear in:
+
+- Home page
+- Channel page
+- Video page
+- Comments
+- Header
+- Sidebar
+- Search results
+- Notifications
+- Every video card
+- Every place where the user's avatar is displayed
+
+When the user changes the profile picture again, every page must instantly display the new avatar.
+
+==================================================
+2. YOUTUBE AMBIENT MODE
+==================================================
+
+Implement a dynamic ambient glow around the video player.
+
+Requirements:
+
+- Detect dominant colors from the playing video.
+- Generate a soft blurred glow around the player.
+- Update continuously while the video changes.
+- Smooth animation.
+- No lag.
+- High performance.
+
+The effect should be similar to YouTube Ambient Mode while keeping my own website colors.
+
+==================================================
+3. WEBSITE PERFORMANCE
+==================================================
+
+The website feels slow.
+
+Optimize everything.
+
+Requirements:
+
+- Pages should open instantly.
+- Eliminate unnecessary re-renders.
+- Lazy load images.
+- Lazy load videos.
+- Cache data where possible.
+- Optimize API requests.
+- Reduce bundle size.
+- Optimize database queries.
+- Optimize React rendering.
+- Prefetch pages.
+- Prefetch routes.
+- Remove unnecessary loading delays.
+
+The website should feel as fast as YouTube.
+
+==================================================
+4. MOBILE HOME PAGE
+==================================================
+
+The mobile layout is incorrect.
+
+Currently two small videos appear on the same row.
+
+I do NOT want that.
+
+On phones:
+
+Display ONE video per row.
+
+Each video should take almost the full screen width.
+
+Large thumbnail.
+
+Below it:
+
+Channel avatar
+
+Title
+
+Channel name
+
+Views
+
+Upload date
+
+Then the next video underneath.
+
+Exactly one video per row.
+
+==================================================
+5. GLOBAL TEST
+==================================================
+
+After implementing everything:
+
+Run the application.
+
+Test:
+
+✓ Avatar upload
+✓ Avatar update
+✓ Avatar display on every page
+✓ Home page
+✓ Channel page
+✓ Watch page
+✓ Mobile layout
+✓ Desktop layout
+✓ Performance
+✓ Ambient Mode
+
+If any issue remains, continue fixing automatically.
+
+Do not stop until all problems are solved.
+
+Finally provide a report listing:
+
+- Every file modified.
+- Every bug fixed.
+- Every optimization performed.
+- Confirmation that all requested features are working correctly.

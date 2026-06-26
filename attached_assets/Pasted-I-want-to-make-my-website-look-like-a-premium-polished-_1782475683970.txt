@@ -1,0 +1,319 @@
+I want to make my website look like a premium, polished video platform inspired by YouTube, while keeping my own branding, colors, logo, and identity.
+
+1. Unify all category tabs
+
+The category navigation must be 100% identical across ALL pages.
+
+Use the Home page as the design reference.
+
+Apply the exact same:
+
+spacing
+padding
+border radius
+font size
+font weight
+hover effect
+active underline
+animation
+height
+alignment
+responsive behavior
+
+to:
+
+Home
+Trending
+Gaming
+Music
+Sports
+Technology
+Education
+Entertainment
+News
+Lifestyle
+Comedy
+Science
+Travel
+Food
+Art
+Fashion
+Health
+Business
+
+There should be only ONE reusable CategoryTabs component used everywhere.
+
+2. Make the entire website feel premium
+
+Improve every page to feel as polished as YouTube.
+
+Do NOT copy YouTube.
+
+Keep my own branding and colors.
+
+Improve:
+
+spacing
+typography
+shadows
+transitions
+animations
+hover effects
+rounded corners
+loading skeletons
+empty states
+responsiveness
+alignment
+
+Everything should look consistent.
+
+3. Video cards
+
+Redesign every video card.
+
+Include:
+
+thumbnail
+duration badge
+channel avatar
+title
+channel name
+verified badge
+views
+upload time
+
+Example:
+
+1.2M views • 2 weeks ago
+
+Hover effects:
+
+smooth scale
+shadow
+thumbnail zoom
+title color transition
+4. Dynamic Ambient Glow like YouTube
+
+Implement YouTube's ambient mode.
+
+When a video is playing:
+
+detect dominant colors from the video
+create a blurred glow behind the player
+animate smoothly while the video changes
+
+The glow should never affect performance significantly.
+
+Use CSS blur + canvas/video color extraction.
+
+5. Watch Page
+
+Redesign the watch page similar to modern YouTube.
+
+Include:
+
+large player
+title
+views
+upload date
+Like button
+Share button
+Save button
+Download button
+Subscribe button
+channel card
+description box
+comments section
+suggested videos
+
+Keep my own colors.
+
+6. Description Box
+
+Style like YouTube.
+
+Collapsed:
+
+first few lines only
+
+Expandable:
+
+Show:
+
+Views
+
+Upload date
+
+Description
+
+Links
+
+Hashtags
+
+More/Less button
+
+Rounded background
+
+Hover animation
+
+7. Account / Channel Page
+
+Redesign completely.
+
+Include:
+
+Large banner
+
+Profile picture
+
+Verified badge
+
+Subscribers
+
+Total videos
+
+Total views
+
+Join date
+
+Social links
+
+Tabs:
+
+Home
+
+Videos
+
+Shorts
+
+Playlists
+
+Community
+
+Channels
+
+About
+
+Search inside channel
+
+Sort videos
+
+Pinned video
+
+Popular videos
+
+Latest videos
+
+8. Buttons
+
+Redesign every button.
+
+Use modern animations.
+
+Hover
+
+Press
+
+Focus
+
+Ripple
+
+Smooth transitions
+
+Rounded design
+
+Professional spacing.
+
+9. Icons
+
+Replace every icon with professional icons.
+
+Use Lucide Icons consistently.
+
+Correct sizes.
+
+Perfect alignment.
+
+Smooth hover animation.
+
+10. Search
+
+Improve search bar.
+
+Animated focus.
+
+Suggestions.
+
+Recent searches.
+
+Trending searches.
+
+Better dropdown.
+
+11. Loading
+
+Create professional skeleton loaders.
+
+No blank pages.
+
+Every page should have loading placeholders.
+
+12. Empty states
+
+Instead of plain text:
+
+"No videos yet"
+
+Create beautiful empty illustrations with icons and messages.
+
+13. Animations
+
+Use Framer Motion.
+
+Smooth page transitions.
+
+Fade
+
+Slide
+
+Scale
+
+Micro interactions
+
+No excessive animation.
+
+14. Responsive Design
+
+Desktop
+
+Laptop
+
+Tablet
+
+Mobile
+
+Everything should remain perfectly aligned.
+
+15. Performance
+
+Avoid duplicate components.
+
+Refactor repeated UI.
+
+Reuse components.
+
+Optimize rendering.
+
+Lazy load images.
+
+Lazy load videos.
+
+Optimize animations.
+
+16. Final Goal
+
+I want the website to feel like a professional product comparable to YouTube in quality and polish, while remaining completely original with my own branding, colors, logo, and identity.
+
+Do not simply imitate YouTube.
+
+Instead, recreate the same level of UX, consistency, smoothness, and premium feel.

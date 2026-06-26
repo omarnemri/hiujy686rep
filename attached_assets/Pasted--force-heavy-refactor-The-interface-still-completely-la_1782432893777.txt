@@ -1,0 +1,29 @@
+/force-heavy-refactor
+
+The interface still completely lacks world-class B2B professionalism, and you have failed to implement the dynamic ambient video glow that interacts with the video frame colors. I need you to blow me away with an executive, jaw-dropping B2B design. 
+
+Execute this absolute, production-grade overhaul right now:
+
+1. Real Dynamic Video Ambient Glow (The Interactive Frame Halo):
+   - To capture the exact feature from YouTube Premium, implement an interactive ambient light bleed surrounding the video player container.
+   - Do this programmatically: Wrap the HTML5 `<video>` player in a relative container. Behind the main video, inject a secondary mirrored video element (or a dynamic canvas layer) that plays the exact same source but is visually transformed using Tailwind and CSS filters: `absolute inset-0 -z-10 blur-3xl opacity-25 scale-105 pointer-events-none mix-blend-screen`.
+   - Ensure this background blur layer actively reflects the actual changing colors of the playing video frame, casting a gorgeous, immersive colored glow onto the surrounding dark UI.
+
+2. True High-End B2B Corporate Interface (Elite Styling):
+   - Eradicate any trace of amateur layout structures. Force the global layout to follow top-tier engineering standards (like Vercel dashboard or Apple Developer platform).
+   - Use strict, razor-sharp geometric borders (`border border-zinc-800/80` in dark mode, `border border-zinc-200` in light mode).
+   - Restrict all component corner roundings strictly to `rounded-md` or `rounded-lg` (6px-8px). No bulky capsules or childish oversized pill frames on cards.
+   - Use premium layout spacing (`gap-8`, `p-6`) with deep padding to let the business data breathe beautifully.
+
+3. Elite YouTube Component Clones:
+   - Search Bar: Rebuild into two distinct visual segments. A crisp text input zone with a solid corporate border, perfectly fused to an independent, heavy neutral action button on the right containing a micro-magnifying glass icon (`bg-zinc-800/80` dark / `bg-zinc-100` light).
+   - Description Container: Position it natively below the title with an advanced layout box (`bg-zinc-900/40` dark, `bg-zinc-50` light) and a fully operational JavaScript click event to slide toggle between compressed and fully expanded states.
+   - Comments Architecture: Organize with a clean, high-density layout. High-resolution circular user avatars (`rounded-full`), metadata headers, and minimal, crisp action triggers below each comment block.
+
+4. Guaranteed Light/Dark Interactivity:
+   - Re-architect the theme context provider. When switched, the entire UI must instantly snap into place:
+     * Dark Mode: Pure, premium deep charcoal text and backgrounds (`bg-zinc-950 text-zinc-100`).
+     * Light Mode: Sharp, clear corporate canvas (`bg-zinc-50 text-zinc-900`).
+   - Primary operational buttons must invert aggressively (pure white blocks in dark mode, pure black blocks in light mode).
+
+Refactor the video player layout and core CSS sheets immediately to unlock this jaw-dropping, elite interactive glow effect.

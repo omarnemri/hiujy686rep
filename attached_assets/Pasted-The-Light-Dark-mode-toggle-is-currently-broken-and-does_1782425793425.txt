@@ -1,0 +1,25 @@
+The Light/Dark mode toggle is currently broken and does not work. Additionally, the interface is still locked into hardcoded colors. We need to completely fix the theme toggle logic and rebuild the color behavior, while adding a comprehensive, YouTube-tier Settings system.
+
+Please implement the following functional and visual overhauls immediately:
+
+1. Dynamic Theme Logic & Color Inversion (Fixing Light/Dark Mode):
+   - Fully fix the Light Mode / Dark Mode switch in the application state so that toggling it completely updates the UI.
+   - Implement strict dynamic color behavior for the primary branding/elements:
+     * In DARK MODE: The current heavy purple/violet must turn into a crisp, clean white or zinc-100.
+     * In LIGHT MODE: The elements must cleanly invert into a sharp, solid black or zinc-900.
+   - Ensure the global background shifts seamlessly between `bg-zinc-950` (Dark) and a clean, premium B2B light gray/white `bg-zinc-50` (Light).
+
+2. YouTube-Grade Comprehensive Settings Panel (All User Controls):
+   - Build a professional, enterprise-grade Settings layout containing all essential user controls inspired by YouTube's advanced settings architecture.
+   - The settings structure must include:
+     * Account & Profile: Edit channel name, custom handle, profile picture, and email.
+     * Appearance & Playback: Strict Toggle for Dark/Light/System theme, video playback quality preferences (Auto, 1080p, etc.), and inline playback controls.
+     * Notifications & Privacy: Fine-grained checkboxes for email notifications, desktop alerts, subscription updates, and video privacy toggles (Public/Private/Unlisted).
+     * Advanced/Developer Settings: API key management, Webhook management for B2B integration, and account deletion options.
+
+3. Complete Visual Overhaul & Layout Refactoring:
+   - Apply the previously requested high-end, data-dense layout grid with professional `gap-6` spacing.
+   - Enforce a strict maximum corporate border-radius (`rounded-md` or `rounded-lg`, 6px-8px) across all components, input fields, and panels to eradicate the childish design completely.
+   - Integrate the subtle Ambient Video Glow effect for thumbnails in Dark mode, shifting it to a soft, clean drop-shadow (`shadow-sm`) layout in Light mode.
+
+Execute a complete functional rewrite of the theme state and build out the full Settings component to make the platform hyper-practical and 100% professional.

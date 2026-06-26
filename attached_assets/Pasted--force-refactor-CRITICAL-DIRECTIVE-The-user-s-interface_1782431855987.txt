@@ -1,0 +1,29 @@
+/force-refactor
+
+CRITICAL DIRECTIVE: The user's interface is completely failing to update, and the Light Mode is totally broken. You must stop making minor incremental patches. You are ordered to overwrite and restructure the frontend UI to match the exact premium visual fidelity and component shapes of YouTube, while fully fixing the Light Mode functionality.
+
+Execute these strict technical and architectural overhauls immediately:
+
+1. Absolute Light Mode Repair & Color Inversion:
+   - Completely fix the theme state context. When the user toggles Light Mode, the UI must successfully shift to a clean, executive B2B light design (`bg-zinc-50` text-zinc-900).
+   - Ensure that ALL buttons and elements respect the strict color inversion rule:
+     * DARK MODE: All buttons, icons, and primary elements must be crisp white or zinc-100 (`dark:bg-zinc-100 dark:text-zinc-900`).
+     * LIGHT MODE: All buttons, icons, and primary elements must be solid black or zinc-900 (`bg-zinc-900 text-zinc-50`).
+
+2. Real Local Profile Picture Upload (No Links/URLs):
+   - Completely remove any text inputs that ask the user to input an avatar URL link.
+   - Replace it in the Settings/Profile section with a real File Upload Input (`<input type="file" accept="image/*" />`).
+   - Implement the local state logic (using a FileReader `readAsDataURL` or an API route) so the user can select an actual downloaded image from their device, upload it, and save it to the app state.
+   - Force all user profile avatars across the entire platform (Top Navbar, Comments Section, Settings) to be perfectly circular (`rounded-full w-10 h-10 object-cover`) and display this uploaded image.
+
+3. YouTube-Exact Components & Formats:
+   - Cinematic Video Ambient Glow: Wrap the video player inside a container that projects a smooth cinematic halo / light bleed using high blur (`blur-3xl opacity-20`) in Dark Mode, transitioning to a clean structure in Light Mode.
+   - YouTube Search Bar: Redesign the top search bar to exactly mimic YouTube. It must be a centered input field with an explicit, separate gray search button container attached to its right side (`border-l border-zinc-800 bg-zinc-800/40 px-6 cursor-pointer`), containing a sharp minimal magnifying glass icon.
+   - Description Box: Place a structured container below the video title (`bg-zinc-900/50` dark, `bg-zinc-100` light) featuring a professional "Show more / Show less" toggle functionality.
+   - Comments Layout: Implement a full YouTube clone for comments. Profile avatar on the left, author name and timestamp on top, the comment text, and minimal Like/Dislike/Reply actions underneath.
+   - Pill Actions: Refactor all operational buttons (Like, Share, Download) to use YouTube's high-end compact capsule layout (`rounded-full px-4 py-2 text-sm font-medium`).
+
+4. Purge All Legacy Styles:
+   - Eradicate any hardcoded purple, violet, or childish rounded shapes. Force all panels, video cards, and headers to strictly share this synchronized YouTube-tier aesthetic grid.
+
+Rewrite the components and theme toggles globally now. Ensure file upload and light mode work flawlessly.

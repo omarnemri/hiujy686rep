@@ -1,0 +1,120 @@
+
+> reps@0.1.0 dev
+> next dev --port 5000
+
+[1G[0K[1m[38;2;173;127;168m▲ Next.js 16.2.9[39m[22m (Turbopack)
+- Local:         http://localhost:5000
+- Network:       http://172.24.0.2:5000
+[32m[1m✓[22m[39m Ready in 401ms
+- Experiments (use with caution):
+  · serverActions
+
+ GET / [32m200[39m in 2.2s[2m (next.js: 1520ms, proxy.ts: 215ms, application-code: 438ms)[22m
+ GET /api/auth/me [33m401[39m in 1450ms[2m (next.js: 951ms, application-code: 499ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 1564ms[2m (next.js: 958ms, application-code: 606ms)[22m
+ GET /login?redirect=%2Fuploads%2Fimages%2F699d3dbf-be02-4768-adb0-cf3776b11cb9.jpg [32m200[39m in 1020ms[2m (next.js: 811ms, proxy.ts: 20ms, application-code: 189ms)[22m
+ GET / [32m200[39m in 106ms[2m (next.js: 4ms, proxy.ts: 4ms, application-code: 98ms)[22m
+ GET /api/auth/me [33m401[39m in 16ms[2m (next.js: 11ms, application-code: 5ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 47ms[2m (next.js: 4ms, application-code: 43ms)[22m
+ GET /login?redirect=%2Fuploads%2Fimages%2F699d3dbf-be02-4768-adb0-cf3776b11cb9.jpg [32m200[39m in 43ms[2m (next.js: 4ms, proxy.ts: 3ms, application-code: 36ms)[22m
+[32m[1m✓[22m[39m Compiled in 6.1s
+ GET / [32m200[39m in 458ms[2m (next.js: 146ms, proxy.ts: 101ms, application-code: 210ms)[22m
+ GET / [32m200[39m in 452ms[2m (next.js: 202ms, proxy.ts: 106ms, application-code: 145ms)[22m
+ GET / [32m200[39m in 451ms[2m (next.js: 214ms, proxy.ts: 106ms, application-code: 130ms)[22m
+ GET / [32m200[39m in 355ms[2m (next.js: 53ms, proxy.ts: 205ms, application-code: 97ms)[22m
+ GET / [32m200[39m in 156ms[2m (next.js: 67ms, proxy.ts: 53ms, application-code: 36ms)[22m
+ GET / [32m200[39m in 348ms[2m (next.js: 43ms, proxy.ts: 232ms, application-code: 73ms)[22m
+ GET / [32m200[39m in 209ms[2m (next.js: 6ms, proxy.ts: 4ms, application-code: 199ms)[22m
+ GET / [32m200[39m in 209ms[2m (next.js: 22ms, proxy.ts: 27ms, application-code: 160ms)[22m
+ GET / [32m200[39m in 190ms[2m (next.js: 88ms, proxy.ts: 19ms, application-code: 83ms)[22m
+ GET / [32m200[39m in 195ms[2m (next.js: 49ms, proxy.ts: 15ms, application-code: 131ms)[22m
+ GET / [32m200[39m in 192ms[2m (next.js: 102ms, proxy.ts: 17ms, application-code: 72ms)[22m
+ GET / [32m200[39m in 187ms[2m (next.js: 87ms, proxy.ts: 44ms, application-code: 55ms)[22m
+ GET / [32m200[39m in 176ms[2m (next.js: 27ms, proxy.ts: 16ms, application-code: 133ms)[22m
+ GET / [32m200[39m in 168ms[2m (next.js: 81ms, proxy.ts: 24ms, application-code: 64ms)[22m
+ GET / [32m200[39m in 163ms[2m (next.js: 98ms, proxy.ts: 21ms, application-code: 44ms)[22m
+ GET / [32m200[39m in 157ms[2m (next.js: 68ms, proxy.ts: 61ms, application-code: 27ms)[22m
+ GET / [32m200[39m in 180ms[2m (next.js: 66ms, proxy.ts: 20ms, application-code: 94ms)[22m
+ GET / [32m200[39m in 183ms[2m (next.js: 23ms, proxy.ts: 9ms, application-code: 150ms)[22m
+ GET / [32m200[39m in 181ms[2m (next.js: 33ms, proxy.ts: 25ms, application-code: 123ms)[22m
+ GET / [32m200[39m in 160ms[2m (next.js: 49ms, proxy.ts: 30ms, application-code: 81ms)[22m
+ GET / [32m200[39m in 141ms[2m (next.js: 55ms, proxy.ts: 33ms, application-code: 53ms)[22m
+ GET / [32m200[39m in 169ms[2m (next.js: 32ms, proxy.ts: 30ms, application-code: 107ms)[22m
+ GET / [32m200[39m in 140ms[2m (next.js: 56ms, proxy.ts: 49ms, application-code: 35ms)[22m
+ GET / [32m200[39m in 254ms[2m (next.js: 10ms, proxy.ts: 17ms, application-code: 227ms)[22m
+ GET / [32m200[39m in 243ms[2m (next.js: 29ms, proxy.ts: 11ms, application-code: 204ms)[22m
+ GET / [32m200[39m in 240ms[2m (next.js: 50ms, proxy.ts: 28ms, application-code: 161ms)[22m
+ GET / [32m200[39m in 239ms[2m (next.js: 82ms, proxy.ts: 28ms, application-code: 128ms)[22m
+ GET / [32m200[39m in 218ms[2m (next.js: 144ms, proxy.ts: 48ms, application-code: 25ms)[22m
+[32m[1m✓[22m[39m Compiled in 358ms
+ GET / [32m200[39m in 302ms[2m (next.js: 102ms, proxy.ts: 69ms, application-code: 131ms)[22m
+ GET / [32m200[39m in 74ms[2m (next.js: 30ms, proxy.ts: 6ms, application-code: 38ms)[22m
+ GET / [32m200[39m in 78ms[2m (next.js: 5ms, proxy.ts: 7ms, application-code: 67ms)[22m
+ GET / [32m200[39m in 328ms[2m (next.js: 4ms, proxy.ts: 8ms, application-code: 316ms)[22m
+ GET /api/auth/me [33m401[39m in 76ms[2m (next.js: 67ms, application-code: 9ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 232ms[2m (next.js: 100ms, application-code: 132ms)[22m
+ GET /login?redirect=%2Fuploads%2Fimages%2F699d3dbf-be02-4768-adb0-cf3776b11cb9.jpg [32m200[39m in 127ms[2m (next.js: 14ms, proxy.ts: 3ms, application-code: 111ms)[22m
+ GET /watch/cmqu53i2y00008sd74unif8fv [32m200[39m in 661ms[2m (next.js: 534ms, proxy.ts: 4ms, application-code: 124ms)[22m
+ GET /api/auth/me [33m401[39m in 52ms[2m (next.js: 41ms, application-code: 11ms)[22m
+ GET /api/videos?limit=10 [32m200[39m in 186ms[2m (next.js: 13ms, application-code: 172ms)[22m
+ GET /api/videos/cmqu53i2y00008sd74unif8fv [32m200[39m in 1158ms[2m (next.js: 872ms, application-code: 285ms)[22m
+ GET /login?redirect=%2Fuploads%2Fvideos%2Fb7feeb36-804f-464f-9616-fb98572d45d3.mp4 [32m200[39m in 190ms[2m (next.js: 75ms, proxy.ts: 37ms, application-code: 78ms)[22m
+ GET /login?redirect=%2Fuploads%2Fimages%2F699d3dbf-be02-4768-adb0-cf3776b11cb9.jpg [32m200[39m in 391ms[2m (next.js: 3ms, proxy.ts: 5ms, application-code: 382ms)[22m
+ GET /api/videos/cmqu53i2y00008sd74unif8fv/comments?page=1 [32m200[39m in 920ms[2m (next.js: 863ms, application-code: 57ms)[22m
+ GET /api/videos/cmqu53i2y00008sd74unif8fv/comments?page=1 [32m200[39m in 56ms[2m (next.js: 29ms, application-code: 26ms)[22m
+ GET / [32m200[39m in 116ms[2m (next.js: 7ms, proxy.ts: 6ms, application-code: 103ms)[22m
+ GET / [32m200[39m in 116ms[2m (next.js: 7ms, proxy.ts: 7ms, application-code: 102ms)[22m
+ GET /api/auth/me [33m401[39m in 22ms[2m (next.js: 13ms, application-code: 9ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 131ms[2m (next.js: 5ms, application-code: 126ms)[22m
+ GET /login?redirect=%2Fuploads%2Fimages%2F699d3dbf-be02-4768-adb0-cf3776b11cb9.jpg [32m200[39m in 61ms[2m (next.js: 4ms, proxy.ts: 6ms, application-code: 51ms)[22m
+ GET /api/auth/me [33m401[39m in 9ms[2m (next.js: 3ms, application-code: 6ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 21ms[2m (next.js: 10ms, application-code: 11ms)[22m
+ GET /login?redirect=%2Fuploads%2Fimages%2F699d3dbf-be02-4768-adb0-cf3776b11cb9.jpg [32m200[39m in 65ms[2m (next.js: 15ms, proxy.ts: 4ms, application-code: 45ms)[22m
+ GET /login?redirect=%2Fsettings [32m200[39m in 26ms[2m (next.js: 3ms, proxy.ts: 4ms, application-code: 19ms)[22m
+ GET /register [32m200[39m in 74ms[2m (next.js: 43ms, proxy.ts: 6ms, application-code: 25ms)[22m
+ GET /login [32m200[39m in 31ms[2m (next.js: 3ms, proxy.ts: 4ms, application-code: 24ms)[22m
+ POST /api/auth/login [32m200[39m in 2.2s[2m (next.js: 1815ms, application-code: 410ms)[22m
+ GET / [32m200[39m in 24ms[2m (next.js: 3ms, proxy.ts: 3ms, application-code: 18ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 27ms[2m (next.js: 3ms, application-code: 25ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 11ms[2m (next.js: 1942µs, application-code: 9ms)[22m
+ GET /settings [32m200[39m in 96ms[2m (next.js: 58ms, proxy.ts: 10ms, application-code: 28ms)[22m
+ GET / [32m200[39m in 129ms[2m (next.js: 3ms, proxy.ts: 4ms, application-code: 122ms)[22m
+ GET /api/auth/me [32m200[39m in 47ms[2m (next.js: 12ms, application-code: 35ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 51ms[2m (next.js: 5ms, application-code: 46ms)[22m
+ GET /watch/cmqu53i2y00008sd74unif8fv [32m200[39m in 210ms[2m (next.js: 106ms, proxy.ts: 10ms, application-code: 95ms)[22m
+ GET /api/videos?limit=10 [32m200[39m in 150ms[2m (next.js: 6ms, application-code: 144ms)[22m
+ GET /api/videos/cmqu53i2y00008sd74unif8fv [32m200[39m in 239ms[2m (next.js: 42ms, application-code: 197ms)[22m
+ GET /api/videos/cmqu53i2y00008sd74unif8fv [32m200[39m in 216ms[2m (next.js: 4ms, application-code: 212ms)[22m
+ GET /api/videos?limit=10 [32m200[39m in 31ms[2m (next.js: 6ms, application-code: 25ms)[22m
+ GET /api/videos/cmqu53i2y00008sd74unif8fv/comments?page=1 [32m200[39m in 71ms[2m (next.js: 40ms, application-code: 30ms)[22m
+ GET /api/videos/cmqu53i2y00008sd74unif8fv/comments?page=1 [32m200[39m in 75ms[2m (next.js: 51ms, application-code: 24ms)[22m
+ GET / [32m200[39m in 66ms[2m (next.js: 3ms, proxy.ts: 4ms, application-code: 58ms)[22m
+ GET /api/auth/me [32m200[39m in 62ms[2m (next.js: 3ms, application-code: 58ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 64ms[2m (next.js: 12ms, application-code: 52ms)[22m
+ GET /notifications [32m200[39m in 63ms[2m (next.js: 35ms, proxy.ts: 5ms, application-code: 23ms)[22m
+ GET /api/notifications [32m200[39m in 135ms[2m (next.js: 66ms, application-code: 69ms)[22m
+ GET /api/notifications [32m200[39m in 138ms[2m (next.js: 55ms, application-code: 83ms)[22m
+ GET /channel/omarnemri [32m200[39m in 557ms[2m (next.js: 525ms, proxy.ts: 3ms, application-code: 29ms)[22m
+ GET /api/users/omarnemri/videos?limit=20 [32m200[39m in 964ms[2m (next.js: 862ms, application-code: 102ms)[22m
+ GET /api/users/omarnemri/videos?limit=20 [32m200[39m in 781ms[2m (next.js: 672ms, application-code: 109ms)[22m
+ GET /api/users/omarnemri [32m200[39m in 1151ms[2m (next.js: 1129ms, application-code: 22ms)[22m
+ GET /api/users/omarnemri [32m200[39m in 1158ms[2m (next.js: 1133ms, application-code: 25ms)[22m
+ GET /watch/cmqu53i2y00008sd74unif8fv [32m200[39m in 88ms[2m (next.js: 37ms, proxy.ts: 4ms, application-code: 48ms)[22m
+ GET /api/videos?limit=10 [32m200[39m in 103ms[2m (next.js: 4ms, application-code: 99ms)[22m
+ GET /api/videos/cmqu53i2y00008sd74unif8fv [32m200[39m in 88ms[2m (next.js: 3ms, application-code: 85ms)[22m
+ GET /api/videos/cmqu53i2y00008sd74unif8fv [32m200[39m in 162ms[2m (next.js: 36ms, application-code: 126ms)[22m
+ GET /api/videos?limit=10 [32m200[39m in 41ms[2m (next.js: 4ms, application-code: 37ms)[22m
+ GET /api/videos/cmqu53i2y00008sd74unif8fv/comments?page=1 [32m200[39m in 74ms[2m (next.js: 37ms, application-code: 37ms)[22m
+ GET /api/videos/cmqu53i2y00008sd74unif8fv/comments?page=1 [32m200[39m in 33ms[2m (next.js: 5ms, application-code: 28ms)[22m
+ POST /api/videos/cmqu53i2y00008sd74unif8fv/like [32m200[39m in 1151ms[2m (next.js: 1128ms, application-code: 23ms)[22m
+ POST /api/users/omarnemri/subscribe [33m400[39m in 794ms[2m (next.js: 779ms, application-code: 15ms)[22m
+ POST /api/users/omarnemri/subscribe [33m400[39m in 53ms[2m (next.js: 41ms, application-code: 12ms)[22m
+ POST /api/users/omarnemri/subscribe [33m400[39m in 48ms[2m (next.js: 31ms, application-code: 16ms)[22m
+ GET /channel/omarnemri [32m200[39m in 89ms[2m (next.js: 38ms, proxy.ts: 4ms, application-code: 47ms)[22m
+ GET /api/users/omarnemri/videos?limit=20 [32m200[39m in 183ms[2m (next.js: 57ms, application-code: 126ms)[22m
+ GET /api/users/omarnemri [32m200[39m in 208ms[2m (next.js: 116ms, application-code: 93ms)[22m
+ GET /api/users/omarnemri [32m200[39m in 18ms[2m (next.js: 2ms, application-code: 16ms)[22m
+ GET /api/users/omarnemri/videos?limit=20 [32m200[39m in 17ms[2m (next.js: 3ms, application-code: 15ms)[22m
+ GET / [32m200[39m in 28ms[2m (next.js: 4ms, proxy.ts: 3ms, application-code: 21ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 26ms[2m (next.js: 3ms, application-code: 23ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 11ms[2m (next.js: 2ms, application-code: 9ms)[22m

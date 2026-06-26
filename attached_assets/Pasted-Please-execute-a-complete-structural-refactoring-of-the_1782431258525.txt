@@ -1,0 +1,24 @@
+Please execute a complete structural refactoring of the layout and key components to match the exact premium architecture and visual fidelity of YouTube's professional interface, while strictly maintaining our established B2B monochrome/zinc color logic (White in Dark Mode, Black in Light Mode). 
+
+Do not change the underlying color system, but rebuild the shapes, layout, and sections based on these precise specifications:
+
+1. Dynamic Video Ambient Glow (Cader Light Bleed):
+   - For the video player/container, implement a highly sophisticated "Ambient Glow" effect. The wrapper surrounding the video frame must project a soft, diffused glow (`blur-3xl opacity-20`) mirroring the canvas lighting onto the background UI, creating an immersive cinematic frame exactly like YouTube's cinematic mode.
+
+2. YouTube-Style Video Description & Comments Section:
+   - Rebuild the Video Description Box: Position it directly beneath the video title. Give it a clean, low-profile background container (`bg-zinc-900/50` in dark, `bg-zinc-100/70` in light) with a crisp "Show more" expand/collapse toggle.
+   - Rebuild the Comments Section: Implement a dedicated comment injection area. It must feature the user's account profile avatar, a clean input text field with an animated bottom underline active state, and a structured layout for rendering top-level comments and nested replies with standard action buttons (Like, Dislike, Reply).
+
+3. Premium Search Bar & Top Navigation:
+   - Redesign the search bar component to perfectly emulate the exact proportions of YouTube's search: a clean, centered input field with an attached, distinct glass-style search button container on the right (`border-l border-zinc-800`). Include a minimal magnifying glass icon.
+   - Ensure the search container feels professional, sleek, and perfectly aligned vertically within the top nav bar.
+
+4. Account Profile Avatar Integration (User Personalization):
+   - Add a dynamic User Profile Picture/Avatar feature in the Top Header and inside the Settings/Comments panels.
+   - The avatar must be a flawless, high-resolution circular frame (`rounded-full`) with a fine border wrapper. If no user image is uploaded, fallback to a clean corporate initial circle or a minimalist modern avatar icon.
+
+5. Premium Button Formats & Layout Borders (No Childish Elements):
+   - Refactor ALL buttons (Subscribe, Share, Like, Download) to match the layout formatting of YouTube's professional UI: compact pill shapes but with mature corporate rounding (`rounded-full`), precise micro-padding, clear technical typography, and strict color inversion (solid white backgrounds in dark mode, solid black backgrounds in light mode).
+   - Ensure all layout containers, video player headers, and section frames use the exact same sharp, balanced structural layout grid to ensure consistency across the entire app.
+
+Maintain the current non-purple dynamic color state. Focus purely on updating the component layout, user features, and shape aesthetics to match world-class streaming platform standards.

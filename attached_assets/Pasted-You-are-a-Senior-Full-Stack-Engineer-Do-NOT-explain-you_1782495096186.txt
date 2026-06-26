@@ -1,0 +1,82 @@
+You are a Senior Full-Stack Engineer.
+
+Do NOT explain your plan.
+Do NOT ask for confirmation.
+Modify the existing project directly.
+
+========================================
+1. VERIFIED BADGE SYSTEM
+========================================
+
+Implement a complete verification badge system for creators.
+
+Users should automatically receive a verified badge when they meet the platform requirements.
+
+Requirements:
+
+- A verified badge should appear next to the channel name everywhere on the website.
+- Use a professional blue verified badge similar to major video platforms, but keep my website's branding.
+- The badge must appear on:
+  - Home page
+  - Video cards
+  - Watch page
+  - Channel page
+  - Search results
+  - Comments
+  - Trending page
+  - Every place where the channel name appears
+
+Automatic verification rules:
+
+- At least 100,000 subscribers.
+- Reach the required total views threshold (configure it as a constant so it can be changed later).
+- The account must not be banned or suspended.
+
+When a creator reaches the requirements:
+
+- Automatically grant verification.
+- Save the verification status in the database.
+- Display the badge immediately across the entire website.
+
+If the creator no longer meets the platform rules (for example an administrator removes verification), the badge should disappear everywhere automatically.
+
+========================================
+2. MOBILE HEADER
+========================================
+
+The mobile header currently shows two profile pictures.
+
+This is incorrect.
+
+Requirements:
+
+- On mobile devices there must only be ONE profile picture.
+- Remove the duplicate avatar near the search bar.
+- Keep only the main account avatar.
+- The mobile header should be clean, aligned and responsive.
+- Verify that no duplicate icons appear on any mobile screen size.
+
+========================================
+3. TEST EVERYTHING
+========================================
+
+After implementation:
+
+- Test desktop.
+- Test tablet.
+- Test mobile.
+- Test the verification system.
+- Test automatic badge updates.
+- Test that only one avatar appears in the mobile header.
+
+If any issue is found, continue fixing it automatically.
+
+Do not stop until all requested features work correctly.
+
+Finally provide a report containing:
+
+- Modified files.
+- Database changes.
+- Verification logic.
+- Mobile UI fixes.
+- Confirmation that everything works correctly.

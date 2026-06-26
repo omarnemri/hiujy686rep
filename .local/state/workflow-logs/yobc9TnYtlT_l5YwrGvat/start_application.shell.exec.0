@@ -1,0 +1,44 @@
+
+> reps@0.1.0 dev
+> next dev --port 5000
+
+[1G[0K[1m[38;2;173;127;168m▲ Next.js 16.2.9[39m[22m (Turbopack)
+- Local:         http://localhost:5000
+- Network:       http://172.24.0.2:5000
+[32m[1m✓[22m[39m Ready in 513ms
+- Experiments (use with caution):
+  · serverActions
+
+ GET / [32m200[39m in 1169ms[2m (next.js: 523ms, proxy.ts: 232ms, application-code: 414ms)[22m
+[33m[1m⚠[22m[39m Blocked cross-origin request to Next.js dev resource /_next/webpack-hmr from "6bb726fb-6976-4c82-bcc5-47882d072314-00-26yydhauff1da.worf.replit.dev".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['6bb726fb-6976-4c82-bcc5-47882d072314-00-26yydhauff1da.worf.replit.dev'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET / [32m200[39m in 112ms[2m (next.js: 8ms, proxy.ts: 32ms, application-code: 72ms)[22m
+ GET /api/auth/me [33m401[39m in 1055ms[2m (next.js: 307ms, application-code: 748ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 1159ms[2m (next.js: 311ms, application-code: 848ms)[22m
+ GET /login?redirect=%2Fsettings [32m200[39m in 1358ms[2m (next.js: 1243ms, proxy.ts: 15ms, application-code: 100ms)[22m
+ GET / [32m200[39m in 86ms[2m (next.js: 7ms, proxy.ts: 10ms, application-code: 69ms)[22m
+ GET /login [32m200[39m in 62ms[2m (next.js: 7ms, proxy.ts: 8ms, application-code: 47ms)[22m
+ GET / [32m200[39m in 71ms[2m (next.js: 4ms, proxy.ts: 5ms, application-code: 62ms)[22m
+ GET /register [32m200[39m in 906ms[2m (next.js: 844ms, proxy.ts: 11ms, application-code: 51ms)[22m
+ GET /register [32m200[39m in 97ms[2m (next.js: 16ms, proxy.ts: 14ms, application-code: 66ms)[22m
+ GET /register [32m200[39m in 72ms[2m (next.js: 9ms, proxy.ts: 8ms, application-code: 54ms)[22m
+ GET /register [32m200[39m in 68ms[2m (next.js: 12ms, proxy.ts: 5ms, application-code: 51ms)[22m
+ GET /register [32m200[39m in 114ms[2m (next.js: 15ms, proxy.ts: 14ms, application-code: 86ms)[22m
+ GET /register [32m200[39m in 955ms[2m (next.js: 170ms, proxy.ts: 387ms, application-code: 398ms)[22m
+ GET /register [32m200[39m in 578ms[2m (next.js: 168ms, proxy.ts: 88ms, application-code: 322ms)[22m
+[33m[1m⚠[22m[39m Found a change in next.config.ts. Restarting the server to apply the changes...
+[1m[38;2;173;127;168m▲ Next.js 16.2.9[39m[22m (Turbopack)
+- Local:         http://localhost:5000
+- Network:       http://172.24.0.2:5000
+[32m[1m✓[22m[39m Ready in 1837ms
+[?25h
+[1G[0K⠙[1G[0K

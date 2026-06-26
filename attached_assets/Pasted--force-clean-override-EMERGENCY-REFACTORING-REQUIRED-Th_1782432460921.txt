@@ -1,0 +1,29 @@
+/force-clean-override
+
+EMERGENCY REFACTORING REQUIRED: The application is completely frozen on legacy styles. The theme toggles, buttons, search bar, and light mode are NOT updating. You must completely bypass the current component cache and force-rewrite the core files. 
+
+Execute these exact instructions step-by-step:
+
+1. Nuke Every Single Purple/Violet Utility:
+   - Search through ALL components, styles, and custom CSS. If you see `bg-purple-X`, `bg-violet-X`, `text-purple-X`, or custom inline hex colors, delete them immediately.
+   - Force global styles to follow strict corporate dynamic neutrality:
+     * Dark Mode: Global background `bg-zinc-950`. Main elements `bg-zinc-900`. Text, primary icons, and button backgrounds must be crisp white (`bg-zinc-100 text-zinc-950`).
+     * Light Mode: Global background `bg-zinc-50`. Main elements `bg-white`. Text, primary icons, and button backgrounds must be solid deep black (`bg-zinc-900 text-zinc-50`).
+
+2. Hard-Code the Local File Upload for Avatar (No Links):
+   - Locate the Profile/Settings panel. Completely delete the `<input type="text" placeholder="Avatar URL" />`.
+   - Replace it with a functional local file input:
+     `<input type="file" accept="image/*" onChange={handleAvatarUpload} className="hidden" id="avatar-input" />`
+   - Implement a standard React/Vue `FileReader` state mechanism to convert the chosen file to a local Base64 URL (`readAsDataURL(file)`), and save it instantly to local storage or global state.
+   - Every single user profile image on the navbar, comment avatars, and channel cards must render this image inside a perfect, circular frame (`rounded-full w-10 h-10 object-cover border border-zinc-800`).
+
+3. Rebuild Search Bar, Description & Cinematic Glow (YouTube Mirror):
+   - Search Component: Structure it exactly like YouTube's desktop layout. A centered crisp input field wrapper with an explicit, separate gray/neutral attached button on the right containing a minimal magnifying glass icon (`flex items-center border border-zinc-700 rounded-l-md ...` and the button with `bg-zinc-800/60 rounded-r-md border-y border-r border-zinc-700 px-6`).
+   - Video Ambient Glow: Wrap the video player container in an absolute wrapper that reads or simulates light emission via a high-end blur filter (`blur-3xl opacity-20 bg-zinc-400/20 pointer-events-none`).
+   - Description Box: Implement a container right below the video title with a dynamic JavaScript conditional height toggle state (`isExpanded ? 'h-auto' : 'h-24 overflow-hidden'`) and a functional "Show more / Show less" text button.
+   - Pill Actions: Format Like, Share, and Download buttons into elegant, unified modern pill shapes (`rounded-full px-4 py-2 text-xs font-semibold tracking-wide`).
+
+4. Verify Component Re-render:
+   - Ensure the theme toggle switch actually fires a state action that updates the `document.documentElement.classList` or the theme context provider so that Light Mode changes are fully visible instantly.
+
+Apply this structural script across the main view files now. Do not keep old code snippets.

@@ -1,0 +1,301 @@
+You are a Senior Full-Stack Engineer and Security Architect.
+
+Do NOT explain your plan.
+Do NOT ask for confirmation.
+
+Modify the existing project directly.
+
+=========================================
+SUPER ADMIN SYSTEM
+=========================================
+
+Convert the account @REPs into the permanent Super Admin account.
+
+The @REPs account must have unrestricted access to the entire platform.
+
+This account cannot lose its permissions.
+
+=========================================
+ADMIN PANEL
+=========================================
+
+Create a professional Admin Panel accessible only by Super Admins.
+
+The dashboard must include:
+
+• Statistics
+• Total users
+• Online users
+• Total videos
+• Total channels
+• Total views
+• Reports
+• Revenue (future ready)
+• Storage usage
+• Recent activity
+• Platform health
+
+=========================================
+USER MANAGEMENT
+=========================================
+
+Allow the Super Admin to:
+
+• Search any user
+• View any profile
+• Change username
+• Change email
+• Change password
+• Reset password
+• Change profile picture
+• Change banner
+• Change channel name
+• Edit account information
+• Delete account
+• Suspend account
+• Ban account
+• Unban account
+• Restore deleted accounts
+• Restore hacked accounts
+• Force logout sessions
+• View login history
+• View devices
+• View IP history
+• Enable or disable accounts
+
+=========================================
+CHANNEL MANAGEMENT
+=========================================
+
+Allow the Super Admin to:
+
+• Edit any channel
+• Delete any channel
+• Recover deleted channels
+• Change channel owner
+• Verify channels
+• Remove verification
+• Feature channels
+• Hide channels
+• Restore hidden channels
+
+=========================================
+VIDEO MANAGEMENT
+=========================================
+
+Allow the Super Admin to:
+
+• Delete videos
+• Restore deleted videos
+• Edit titles
+• Edit thumbnails
+• Edit descriptions
+• Change visibility
+• Remove inappropriate content
+• Feature videos
+• Review reported videos
+
+=========================================
+VERIFICATION
+=========================================
+
+The Admin Panel must include a Verification section.
+
+The Super Admin can:
+
+• Grant verification badges
+• Remove verification badges
+• See why a user qualifies
+• Approve or reject verification manually
+
+=========================================
+SUPPORT SYSTEM
+=========================================
+
+Create a complete Support Center.
+
+Normal users should have:
+
+Help & Support
+
+Inside it:
+
+• Contact Support
+• Open Ticket
+• Live Support Chat
+• Report Bug
+• Report User
+• Report Video
+• Account Recovery Request
+• Appeal Ban
+• Verification Request
+
+Each support ticket should have:
+
+Open
+
+Pending
+
+Answered
+
+Closed
+
+Priority
+
+Attachments
+
+Conversation history
+
+=========================================
+ADMIN CHAT
+=========================================
+
+Inside the Admin Panel create:
+
+Support Inbox
+
+Where admins can:
+
+Reply to users
+
+Close tickets
+
+Assign tickets
+
+Search tickets
+
+Filter tickets
+
+Mark solved
+
+=========================================
+ADMIN ROLES
+=========================================
+
+The Super Admin can create other Admin accounts.
+
+Roles:
+
+Super Admin
+
+Administrator
+
+Moderator
+
+Support Agent
+
+Content Reviewer
+
+Each role must have configurable permissions.
+
+Example:
+
+Support Agent
+
+✓ Reply to tickets
+
+✗ Delete channels
+
+✗ Delete videos
+
+✗ Manage admins
+
+Moderator
+
+✓ Ban users
+
+✓ Unban users
+
+✓ Remove comments
+
+✓ Remove videos
+
+✗ Manage admins
+
+Administrator
+
+Nearly all permissions except Super Admin exclusive settings.
+
+=========================================
+PERMISSION SYSTEM
+=========================================
+
+Every permission must be role-based.
+
+Never hardcode permissions.
+
+Permissions should be stored in the database.
+
+=========================================
+SECURITY
+=========================================
+
+Protect the Admin Panel.
+
+Only authorized admins can access it.
+
+Non-admin users must receive an "Access Denied" page.
+
+Log every admin action.
+
+Examples:
+
+Deleted video
+
+Banned user
+
+Granted verification
+
+Changed password
+
+Deleted channel
+
+Every action should be recorded.
+
+=========================================
+SETTINGS
+=========================================
+
+Platform Settings
+
+Site name
+
+Logo
+
+Theme
+
+Maintenance mode
+
+Registration on/off
+
+Uploads on/off
+
+Comments on/off
+
+Verification requirements
+
+Maximum upload size
+
+Allowed video formats
+
+Email settings
+
+Notification settings
+
+Storage settings
+
+=========================================
+FINAL REQUIREMENT
+=========================================
+
+Keep the existing website design and branding.
+
+Integrate the Admin Panel seamlessly.
+
+Run the project.
+
+Verify every permission works correctly.
+
+Verify the Super Admin account @REPs has full control over the platform.
+
+Provide a report listing every file modified and every feature implemented.

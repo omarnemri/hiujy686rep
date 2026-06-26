@@ -1,0 +1,413 @@
+You are a senior UI/UX engineer and frontend architect.
+
+Do NOT explain your plan.
+Do NOT stop after one task.
+Do NOT ask for confirmation.
+
+Analyze the entire project, modify every necessary file, and keep working until ALL requested improvements are fully implemented.
+
+========================
+GLOBAL UI CONSISTENCY
+========================
+
+The category navigation is inconsistent.
+
+The Home page has the correct design.
+
+Every other page has a different one.
+
+Use the Home page as the ONLY source of truth.
+
+The following category tabs MUST look IDENTICAL on every page:
+
+All
+Gaming
+Music
+Sports
+Technology
+Education
+Entertainment
+News
+Lifestyle
+Comedy
+Science
+Travel
+Food
+Art
+Fashion
+Health
+Business
+
+Make every page use ONE reusable CategoryTabs component.
+
+The following must be exactly identical everywhere:
+
+- spacing
+- gap
+- padding
+- font
+- border radius
+- active indicator
+- hover animation
+- transition
+- colors
+- responsive behavior
+- alignment
+- height
+- scrolling behavior
+
+Never duplicate the component.
+
+========================
+MAKE THE WEBSITE FEEL PREMIUM
+========================
+
+Keep my own branding.
+
+Keep my own colors.
+
+Keep my own logo.
+
+DO NOT clone YouTube.
+
+Instead, make the website reach YouTube-level quality.
+
+Improve every page:
+
+Home
+
+Trending
+
+Explore
+
+Categories
+
+Watch Page
+
+Channel Page
+
+Profile
+
+Settings
+
+Search
+
+Everything must have:
+
+perfect spacing
+
+modern typography
+
+consistent shadows
+
+beautiful hover effects
+
+micro animations
+
+smooth transitions
+
+premium layout
+
+professional responsive design
+
+========================
+VIDEO CARDS
+========================
+
+Redesign every video card.
+
+Each card must include:
+
+thumbnail
+
+duration badge
+
+channel avatar
+
+video title
+
+channel name
+
+verified badge
+
+views
+
+upload time
+
+Example:
+
+1.8M views • 2 weeks ago
+
+Hover animation:
+
+shadow
+
+slight scale
+
+thumbnail zoom
+
+smooth title animation
+
+========================
+WATCH PAGE
+========================
+
+Completely redesign it.
+
+Add:
+
+large player
+
+video title
+
+views
+
+upload date
+
+Like
+
+Dislike
+
+Share
+
+Save
+
+Download
+
+Clip
+
+Subscribe
+
+channel information
+
+verified badge
+
+subscriber count
+
+professional description
+
+comments
+
+related videos
+
+Everything must feel modern.
+
+========================
+DESCRIPTION
+========================
+
+The description must look similar to YouTube.
+
+Rounded container.
+
+Collapsed by default.
+
+Expand with Show More.
+
+Display:
+
+Views
+
+Upload date
+
+Description
+
+Links
+
+Hashtags
+
+Styled text
+
+Beautiful spacing
+
+Professional typography
+
+========================
+CHANNEL PAGE
+========================
+
+Completely redesign the account page.
+
+Add:
+
+large banner
+
+profile picture
+
+verified badge
+
+subscriber count
+
+total views
+
+total videos
+
+join date
+
+social links
+
+tabs
+
+Home
+
+Videos
+
+Shorts
+
+Playlists
+
+Community
+
+Channels
+
+About
+
+Search videos
+
+Sort videos
+
+Featured video
+
+Popular videos
+
+Latest uploads
+
+Everything should look modern.
+
+========================
+BUTTONS
+========================
+
+Redesign ALL buttons.
+
+Modern.
+
+Rounded.
+
+Smooth.
+
+Hover animation.
+
+Pressed animation.
+
+Focus animation.
+
+Ripple effect.
+
+========================
+ICONS
+========================
+
+Replace every icon.
+
+Use only professional Lucide icons.
+
+Correct sizes.
+
+Perfect alignment.
+
+Smooth hover animation.
+
+========================
+SEARCH
+========================
+
+Improve search.
+
+Animated focus.
+
+Suggestions.
+
+Recent searches.
+
+Trending searches.
+
+Professional dropdown.
+
+========================
+LOADING
+========================
+
+Add skeleton loaders.
+
+Never show empty blank pages.
+
+========================
+EMPTY STATES
+========================
+
+Replace plain messages.
+
+For example:
+
+"No videos yet"
+
+should become beautiful empty illustrations with icons.
+
+========================
+YOUTUBE AMBIENT MODE
+========================
+
+Implement a dynamic ambient glow behind the video player.
+
+The glow must automatically extract dominant colors from the currently playing video.
+
+The colors must smoothly animate while the video changes.
+
+Use efficient canvas color extraction.
+
+Use blurred gradients.
+
+No FPS drops.
+
+No lag.
+
+Keep my website colors while blending with the video colors.
+
+========================
+RESPONSIVE
+========================
+
+Desktop
+
+Laptop
+
+Tablet
+
+Mobile
+
+Everything must stay aligned.
+
+========================
+PERFORMANCE
+========================
+
+Remove duplicated code.
+
+Reuse components.
+
+Lazy load videos.
+
+Lazy load images.
+
+Optimize rendering.
+
+Optimize animations.
+
+========================
+VERY IMPORTANT
+========================
+
+DO NOT only change CSS.
+
+Inspect every page.
+
+Find every inconsistency.
+
+Fix every inconsistency.
+
+Do not stop until every page has the same design system.
+
+The final result must feel like a premium modern video platform inspired by YouTube's UX quality, while keeping my own branding, colors, identity, and originality.
+
+At the end, provide a summary of every file that was modified and every improvement that was implemented.

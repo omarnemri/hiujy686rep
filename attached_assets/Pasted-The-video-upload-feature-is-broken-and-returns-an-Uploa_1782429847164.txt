@@ -1,0 +1,27 @@
+The video upload feature is broken and returns an "Upload failed" error. We need to debug and completely fix the video upload workflow (both frontend and backend API).
+
+Please audit and fix the codebase based on these common failure points:
+
+1. Request Body Size Limit (Next.js / Node.js):
+   - Next.js API routes have a default body size limit of 4MB. Since we are uploading videos, this will instantly fail.
+   - Go to the video upload API route (e.g., `pages/api/upload.ts` or `app/api/upload/route.ts`).
+   - Export a custom config to disable or drastically increase the body parser limit:
+     export const config = {
+       api: {
+         bodyParser: false, // Disables body parser to handle streams/form-data directly
+       },
+     };
+   - If using Express/Node.js, ensure `express.json({ limit: '500mb' })` and `express.urlencoded({ limit: '500mb' })` are configured, or use a streaming multipart parser like 'multer' or 'formidable'.
+
+2. Missing or Incorrect Local Storage Directories:
+   - If the backend is saving files locally (e.g., inside a `/public/uploads` or `/tmp` folder), ensure the script checks if the directory exists, and creates it automatically if it doesn't:
+     if (!fs.existsSync(uploadDir)) { fs.mkdirSync(uploadDir, { recursive: true }); }
+
+3. Missing Cloud/Database Credentials:
+   - If the platform is trying to upload directly to a cloud provider (like Cloudinary, AWS S3, or Supabase), check if the environment variables (`CLOUDINARY_URL`, `AWS_ACCESS_KEY`, etc.) are properly referenced. If they are missing, default the upload logic to save the file locally in the project directory for now so it doesn't crash.
+
+4. Frontend Error Handling & Form-Data:
+   - Ensure the frontend fetch/axios request sends the video file properly enclosed inside a `FormData` object with the correct headers (`'Content-Type': 'multipart/form-data'`).
+   - Fix the UI to show the precise backend error message instead of a generic "Upload failed" so we can see exactly what goes wrong if a minor issue persists.
+
+Review the upload route and components, fix the file-size restrictions, and make sure the video uploads successfully.

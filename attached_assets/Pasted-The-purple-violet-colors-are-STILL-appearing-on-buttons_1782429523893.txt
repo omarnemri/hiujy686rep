@@ -1,0 +1,23 @@
+The purple/violet colors are STILL appearing on buttons and other UI elements. They have not successfully inverted. We need to strictly enforce the dynamic black/white inversion and eliminate every single trace of purple from the codebase.
+
+Please execute the following hard refactoring immediately:
+
+1. Absolute Purple Eradication & Strict Color Inversion:
+   - Search the entire codebase for any Tailwind classes containing `purple`, `violet`, `fuchsia`, or hex codes like `#4f46e5` or similar tones. 
+   - Replace them completely with a strict dynamic theme system for ALL buttons, borders, badges, and accents:
+     * In DARK MODE: All previous purple buttons/elements must become solid white or zinc-100 text/backgrounds (e.g., `dark:bg-zinc-100 dark:text-zinc-900`, or `dark:border-zinc-100`).
+     * In LIGHT MODE: All those same buttons/elements must invert completely into solid black or zinc-900 text/backgrounds (e.g., `bg-zinc-900 text-zinc-50`, or `border-zinc-900`).
+
+2. Button States Refactoring:
+   - For primary buttons: Ensure they switch completely to crisp white in dark mode and solid black in light mode. Hover states must be sleek and low-contrast (e.g., light gray hover in dark mode, dark gray hover in light mode).
+   - For secondary buttons or icon toggles: Use subtle borders (`border-zinc-800` in dark, `border-zinc-200` in light) with completely neutral text.
+
+3. Global CSS Check:
+   - Open your main CSS configuration file (e.g., `globals.css`, `app.css`, or `index.css`). If there are any custom utility classes or CSS variables defining a purple primary color (like `--primary: 263.4 70% 50.4%`), force-write them to match the Zinc/Neutral scale:
+     * Dark variables: Backgrounds must be pure deep zinc (`#09090b`), foreground/buttons must be white (`#fafafa`).
+     * Light variables: Backgrounds must be pure clean zinc (`#fafafa`), foreground/buttons must be black (`#09090b`).
+
+4. Final Clean Up:
+   - Ensure that components like video tags, category selectors, and login buttons all perfectly respect this exact dark=white / light=black rule. 
+
+Do not leave any hardcoded purple components. Force the entire UI to update now.

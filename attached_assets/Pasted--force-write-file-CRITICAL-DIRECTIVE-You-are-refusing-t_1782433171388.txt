@@ -1,0 +1,39 @@
+/force-write-file
+
+CRITICAL DIRECTIVE: You are refusing to update the layout and core components. Stop patching. I demand an absolute, structural code rewrite. You must completely overwrite the frontend files to deliver a world-class, jaw-dropping B2B Enterprise SaaS interface that visually outperforms YouTube.
+
+Please completely replace the current code in your main layout and video player files with this exact implementation:
+
+1. Dynamic Video Ambient Glow (The Interactive Frame Halo):
+   - Wrap the HTML5 `<video>` player inside a relative container. 
+   - To achieve the exact YouTube Premium cinematic mode, inject a mirrored background video layer directly behind the primary video player:
+     ```tsx
+     <div className="relative group">
+       {/* The Dynamic Glow Layer */}
+       <video 
+         src={videoSrc} 
+         className="absolute inset-0 -z-10 w-full h-full object-cover blur-3xl opacity-25 scale-105 pointer-events-none mix-blend-screen select-none" 
+         muted 
+         ref={glowVideoRef}
+       />
+       {/* The Main Video Player */}
+       <video src={videoSrc} className="relative z-10 aspect-video w-full rounded-md border border-zinc-800/80" controls />
+     </div>
+     ```
+   - Ensure you add a JavaScript sync effect so that whenever the main video plays, pauses, or seeks, the background glow video executes the exact same state (`glowVideo.currentTime = mainVideo.currentTime`). This creates a live, interactive color bleed onto the dark UI.
+
+2. True High-Density B2B UI & Shape Refactoring:
+   - Eradicate all childish, oversized capsules and neon elements. 
+   - Restrict all corner roundings system-wide to sharp, elegant technical standards (`rounded-md` or `rounded-lg` maximum, between 6px to 8px).
+   - Use strict, razor-sharp geometric dividers (`border border-zinc-800/60` in dark mode, `border border-zinc-200` in light mode) with professional padding (`p-6`, `gap-8`) to create a high-end SaaS feel.
+
+3. Complete YouTube Component Refactoring:
+   - Search Bar: Rebuild into two perfectly fused distinct segments. A clean text input field with a solid border, attached to an independent, distinct gray action button on the right containing a micro-magnifying glass icon (`bg-zinc-800/80` in dark / `bg-zinc-100` in light).
+   - Description Box: Place a structured container below the title (`bg-zinc-900/40` dark, `bg-zinc-100` light) with a functional JavaScript state trigger (`isOpen ? 'h-auto' : 'h-24 overflow-hidden'`) for a crisp "Show more / Show less" toggle.
+   - Comments Layout: Implement a high-density structured layout with circular profile avatars (`rounded-full`), clean user meta-tags, and compact text fields.
+
+4. Hard-Coded Light/Dark Mode Execution:
+   - Fix the theme state logic so that switching instantly changes the root document classes.
+   - Invert elements aggressively: Dark mode must be pure rich charcoal (`bg-zinc-950 text-zinc-100`), and Light mode must be a pristine, professional light gray (`bg-zinc-50 text-zinc-900`). Primary action buttons must invert completely (solid white blocks in dark mode, solid black blocks in light mode).
+
+Do not make partial updates. Completely overwrite the code files to force these visual changes immediately.

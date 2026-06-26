@@ -1,0 +1,29 @@
+Please completely redesign the UI/UX of the frontend to transform it from a casual/gaming aesthetic into an ultra-premium, cutting-edge B2B Enterprise SaaS video platform. The design must feel sharper, more sophisticated, and more technically advanced than a standard YouTube layout, employing modern web aesthetics like subtle ambient video glows and ultra-clean layout systems.
+
+Refactor the Tailwind CSS and components using these strict architectural design guidelines:
+
+1. Color Palette & Premium Theme (Sophisticated B2B Dark Mode):
+   - Replace all current purple/violet tints with a highly professional, neutral dark slate/zinc palette (Background: `bg-zinc-950`, Sidebar/Cards: `bg-zinc-900`, Borders: `border-zinc-800/60`).
+   - Strictly prohibit random, childish, or oversaturated neon colors. 
+   - Accent Color: Use a crisp, precise corporate Indigo (`bg-indigo-600` / `text-indigo-400`) or a sharp system blue exclusively for active states, key metrics, and primary call-to-actions.
+
+2. Advanced Visual Effects (Ambient Video Glow & Subtle Glass):
+   - Video Glow Effect: For video thumbnails and active video containers, implement a modern 'ambient glow' or 'blur bleed' effect. Behind the thumbnail wrapper, add a absolute-positioned pseudo-element or blurred backdrop layer that subtly mirrors the thumbnail's underlying lighting context using a soft, low-opacity glow (`blur-2xl opacity-20 transition-opacity duration-300`).
+   - Use subtle glassmorphism for sticky elements like the Top Header or Sidebar background (`bg-zinc-900/80 backdrop-blur-md border-b border-zinc-800/50`).
+
+3. Component Structure & Refactoring:
+   - Sidebar Navigation: Minimalist and enterprise-grade. Remove heavy background color blocks on hover/active states. Instead, indicate active links with a precise, sharp vertical border accent line on the left (`border-l-2 border-indigo-500`) and a subtle text weight shift.
+   - Video Grid & Cards: Change video cards to a strict, standard 16:9 cinematic aspect ratio (`aspect-video`). The duration badge must be a sharp, tiny overlay in the bottom-right corner using a clean, semi-transparent backdrop (`bg-black/60 backdrop-blur-sm text-zinc-200 text-[10px] tracking-wider px-1.5 py-0.5 rounded`).
+   - Header & Search Bar: Redesign the search bar into a sleek, low-profile component. Give it a precise border (`border-zinc-800`), an integrated minimal search icon, and a crisp placeholder. Remove large capsule roundings.
+   - Category Tabs: Replace the bulky, pill-shaped category buttons with elegant text-only tabs or thin-bordered selectors. Use a clean bottom-underline (`border-b-2 border-indigo-500`) to highlight the active tab.
+
+4. Typography, Hierarchy & Spacing:
+   - Font: Enforce a clean, modern geometric sans-serif (such as Inter or system-sans).
+   - Text Scale: Titles must be crisp and semi-bold (`text-sm font-semibold tracking-tight text-zinc-100`). Metadata (views, date, enterprise tag) must be compact, elegant, and muted (`text-xs text-zinc-400`).
+   - Layout Spacing: Implement generous, professional padding and grid configurations (`gap-6` or `gap-8`) to prevent visual crowding and give the enterprise dashboard a high-end feel.
+
+5. Borders & Radii:
+   - Eliminate all childish, highly rounded corners. Restrict all element border-radii to precise corporate standards (`rounded-md` or `rounded-lg` maximum, roughly 6px to 8px).
+   - Use ultra-thin, low-contrast subtle borders for clean structural segmentation.
+
+Apply these visual and structural updates uniformly across the entire interface layout (Sidebar, Top Navigation Header, and Dashboard Video Grid).

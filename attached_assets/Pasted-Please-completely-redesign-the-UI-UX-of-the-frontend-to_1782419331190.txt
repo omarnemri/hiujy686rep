@@ -1,0 +1,24 @@
+Please completely redesign the UI/UX of the frontend to transform it from a casual/gaming aesthetic into a premium, ultra-professional B2B Enterprise SaaS video platform. Refactor the Tailwind CSS / styles using the following strict design system guidelines:
+
+1. Color Palette (Sophisticated B2B Dark Mode):
+   - Replace the current purple-tinted backgrounds with a clean, neutral dark palette. Use Slate or Zinc tones (e.g., Background: `bg-zinc-950`, Cards/Sidebar: `bg-zinc-900`, Borders: `border-zinc-800`).
+   - Accent Color: Use a single premium, muted accent color (like Indigo `bg-indigo-600` or a sharp corporate violet `#4f46e5`) strictly for primary actions, active navigation states, and subtle highlights. Avoid neon/bright oversaturation.
+
+2. Typography & Hierarchy:
+   - Use a clean, modern geometric sans-serif typeface (like Inter or system-sans).
+   - Standardize text sizes: Titles should be crisp and semi-bold (`font-semibold text-zinc-100`), while metadata (views, date, category) should be smaller, elegant, and muted (`text-xs text-zinc-400`).
+
+3. Borders & Radii (Remove the childish look):
+   - Dramatically reduce the excessive border-radii. Change bulky pill shapes and large rounded corners to sharp, elegant configurations (`rounded-md` or `rounded-lg` max, around 6px to 8px).
+   - Use thin, subtle, low-contrast borders (`border border-zinc-800`) to separate sections cleanly instead of heavy color blocking.
+
+4. Component Refactoring:
+   - Sidebar Navigation: Make it minimalist. Active states should have a subtle background shift or a clean vertical accent line on the left, not a massive bright block.
+   - Video Cards: Ensure a perfect 16:9 aspect ratio for video thumbnails. The duration badge should be a tiny, clean overlay in the bottom-right corner with a semi-transparent black background (`bg-black/70 text-white rounded px-1.5 py-0.5 text-[10px]`).
+   - Category Tags: Replace the chunky, highly rounded colorful pills with elegant, low-profile text tabs. The active tab should have a clean, solid or underlined indicator.
+   - Top Header & Search Bar: Make the search bar sleek with a subtle border, clear padding, and a sharp, minimal search icon inside.
+
+5. Spacing & Grid:
+   - Implement consistent, generous padding and grid gaps (`gap-6` or `gap-8`) to give the content room to breathe, achieving a high-end dashboard feel.
+
+Please apply these structural and visual changes across the entire homepage, sidebar, header, and video grid layout.

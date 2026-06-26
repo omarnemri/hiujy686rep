@@ -1,0 +1,139 @@
+You are a Senior Frontend Engineer and Mobile UX Designer.
+
+Do NOT explain your plan.
+Do NOT ask for confirmation.
+Modify the existing project directly.
+
+Keep my branding and colors.
+
+====================================================
+1. MOBILE WATCH PAGE
+====================================================
+
+Improve the mobile video player layout.
+
+Requirements:
+
+- The video player must touch the left and right edges of the screen.
+- Remove the horizontal margins around the video.
+- The top of the video should align naturally with the page header like modern video platforms.
+- The video should feel immersive.
+- Maintain the correct aspect ratio.
+- Support portrait and landscape orientation.
+
+====================================================
+2. AMBIENT MODE
+====================================================
+
+Reduce the intensity of the ambient glow.
+
+The glow is currently too strong.
+
+Requirements:
+
+- Reduce opacity by about 30–40%.
+- Keep the effect soft and premium.
+- Never blur the UI below the player.
+- The glow must only exist behind the video.
+- The title, buttons, description, comments and recommended videos must remain perfectly sharp.
+
+====================================================
+3. MINI PLAYER
+====================================================
+
+Implement a YouTube-like Mini Player.
+
+When the user starts scrolling down while watching a video:
+
+- The video should smoothly shrink.
+- Move to a floating mini-player.
+- Keep playing without interruption.
+- Stay visible while browsing.
+
+The mini-player should:
+
+- Float above the current page.
+- Appear in the bottom-right corner on desktop.
+- Appear in the bottom-right corner on mobile with proper spacing.
+- Have rounded corners and a shadow.
+- Include:
+  - Close button (X)
+  - Expand button
+  - Play/Pause button
+  - Progress bar
+
+====================================================
+4. PAGE CONTINUITY
+====================================================
+
+The user should remain on the page they came from.
+
+Examples:
+
+If the user opened the video from Home:
+→ The mini-player should appear while the Home feed remains visible.
+
+If the user opened the video from Search:
+→ The Search page should remain behind the mini-player.
+
+If the user opened the video from Trending:
+→ Trending should remain behind the mini-player.
+
+If the user opened the video from a Channel:
+→ The Channel page should remain behind the mini-player.
+
+Do not reload the page.
+
+Do not lose the scroll position.
+
+Preserve the browsing context exactly like YouTube.
+
+====================================================
+5. ANIMATIONS
+====================================================
+
+Use smooth animations.
+
+The transition from full player to mini-player should be fluid.
+
+No lag.
+
+No flashing.
+
+No layout jumps.
+
+====================================================
+6. PERFORMANCE
+====================================================
+
+Optimize rendering.
+
+Avoid unnecessary re-renders.
+
+Do not interrupt playback.
+
+The mini-player should consume minimal resources.
+
+====================================================
+7. TESTING
+====================================================
+
+Test on:
+
+- Desktop
+- Tablet
+- Mobile
+
+Verify:
+
+✓ Edge-to-edge mobile player.
+✓ Softer ambient glow.
+✓ Sharp UI outside the glow.
+✓ Mini-player works correctly.
+✓ Playback never stops.
+✓ Original page stays visible behind the mini-player.
+✓ No console errors.
+
+If any issue remains, continue fixing it automatically until everything works correctly.
+
+Finally provide a report listing every modified file and every completed feature.

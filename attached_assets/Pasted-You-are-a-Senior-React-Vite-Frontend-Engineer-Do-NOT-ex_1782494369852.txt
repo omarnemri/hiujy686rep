@@ -1,0 +1,93 @@
+You are a Senior React/Vite Frontend Engineer.
+
+Do NOT explain your plan.
+Do NOT ask for confirmation.
+Modify the existing project directly.
+
+========================================
+IMPLEMENT YOUTUBE-LIKE AMBIENT MODE
+========================================
+
+I want my video player to have an Ambient Mode similar to YouTube.
+
+Do NOT fake the effect using fixed CSS colors.
+
+Implement a REAL dynamic ambient lighting system.
+
+Requirements:
+
+1. Detect the dominant colors from the currently playing video in real time.
+
+2. Use Canvas API to extract colors from the video frames.
+
+3. Create multiple blurred radial gradients around the video player using those colors.
+
+4. Smoothly animate the colors as the video changes.
+
+5. The glow must surround the entire player without covering the video.
+
+6. Keep the effect subtle and premium.
+
+7. The glow should fade smoothly when the video is paused.
+
+8. The effect must work in both light and dark mode.
+
+9. Optimize performance:
+   - Use requestAnimationFrame or a throttled update loop.
+   - Never cause FPS drops.
+   - Avoid unnecessary re-renders.
+   - Clean up listeners when leaving the page.
+
+========================================
+PROJECT INTEGRATION
+========================================
+
+Inspect the existing project.
+
+Find the current Video Player component.
+
+Integrate Ambient Mode directly into that component.
+
+Do NOT create duplicate players.
+
+Reuse the existing player.
+
+Modify all required files automatically.
+
+========================================
+STYLING
+========================================
+
+Create a premium glow similar to YouTube.
+
+Use:
+
+- CSS blur
+- opacity transitions
+- multiple radial gradients
+- smooth animation
+- rounded corners
+- responsive sizing
+
+The effect should look modern and high quality.
+
+========================================
+TESTING
+========================================
+
+After implementation:
+
+- Run the application.
+- Test the effect with different videos.
+- Verify there are no console errors.
+- Verify there are no performance issues.
+- Verify the glow updates correctly when the video changes.
+
+If any issue appears, continue fixing it automatically.
+
+Only stop when the Ambient Mode works correctly.
+
+Finally provide a report listing:
+- Every modified file.
+- Every component changed.
+- How the ambient lighting works.

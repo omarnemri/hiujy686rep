@@ -1,0 +1,80 @@
+
+> reps@0.1.0 dev
+> next dev --port 5000
+
+[1G[0K[1m[38;2;173;127;168m▲ Next.js 16.2.9[39m[22m (Turbopack)
+- Local:         http://localhost:5000
+- Network:       http://172.24.0.2:5000
+[32m[1m✓[22m[39m Ready in 352ms
+[33m[1m⚠[22m[39m Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /home/runner/workspace/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /home/runner/workspace/reps/package-lock.json
+
+- Experiments (use with caution):
+  · serverActions
+
+[37m[1m○[22m[39m Compiling / ...
+ GET / [32m200[39m in 5.3s[2m (next.js: 4.8s, proxy.ts: 245ms, application-code: 229ms)[22m
+ GET / [32m200[39m in 3.1s[2m (next.js: 2.7s, proxy.ts: 11ms, application-code: 349ms)[22m
+[31m[1m⨯[22m[39m Error: Failed to load external module @prisma/client-436c0a6c6a636a5b: Error: Cannot find module '.prisma/client/default'
+Require stack:
+- /home/runner/workspace/reps/node_modules/@prisma/client/default.js
+- /home/runner/workspace/reps/.next/dev/server/chunks/[root-of-the-server]__0f8fk85._.js
+- /home/runner/workspace/reps/.next/dev/server/chunks/[turbopack]_runtime.js
+- /home/runner/workspace/reps/.next/dev/server/middleware.js
+- /home/runner/workspace/reps/node_modules/next/dist/server/next-server.js
+- /home/runner/workspace/reps/node_modules/next/dist/server/dev/next-dev-server.js
+- /home/runner/workspace/reps/node_modules/next/dist/server/next.js
+- /home/runner/workspace/reps/node_modules/next/dist/server/lib/start-server.js
+    at <unknown> (lib/db.ts:1:1)
+    at module evaluation (.next/dev/server/chunks/[root-of-the-server]__1vitfbw._.js:47:30)
+    at <unknown> (app/api/videos/route.ts:2:1)
+    at module evaluation (.next/dev/server/chunks/[root-of-the-server]__1vitfbw._.js:499:30)
+    at Object.<anonymous> (.next/dev/server/app/api/videos/route.js:6:3)
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { [33mPrismaClient[0m } [36mfrom[0m [32m"@prisma/client"[0m;
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m [36mimport[0m { [33mPrismaPg[0m } [36mfrom[0m [32m"@prisma/adapter-pg"[0m;
+  [90m3 |[0m
+  [90m4 |[0m [36mfunction[0m createPrismaClient() { {
+  page: [32m'/api/auth/me'[39m
+}
+[31m[1m⨯[22m[39m Error: Failed to load external module @prisma/client-436c0a6c6a636a5b: Error: Cannot find module '.prisma/client/default'
+Require stack:
+- /home/runner/workspace/reps/node_modules/@prisma/client/default.js
+- /home/runner/workspace/reps/.next/dev/server/chunks/[root-of-the-server]__0f8fk85._.js
+- /home/runner/workspace/reps/.next/dev/server/chunks/[turbopack]_runtime.js
+- /home/runner/workspace/reps/.next/dev/server/middleware.js
+- /home/runner/workspace/reps/node_modules/next/dist/server/next-server.js
+- /home/runner/workspace/reps/node_modules/next/dist/server/dev/next-dev-server.js
+- /home/runner/workspace/reps/node_modules/next/dist/server/next.js
+- /home/runner/workspace/reps/node_modules/next/dist/server/lib/start-server.js
+    at <unknown> (lib/db.ts:1:1)
+    at module evaluation (.next/dev/server/chunks/[root-of-the-server]__1vitfbw._.js:47:30)
+    at <unknown> (app/api/videos/route.ts:2:1)
+    at module evaluation (.next/dev/server/chunks/[root-of-the-server]__1vitfbw._.js:499:30)
+    at Object.<anonymous> (.next/dev/server/app/api/videos/route.js:6:3)
+[31m[1m>[0m [90m1 |[0m [36mimport[0m { [33mPrismaClient[0m } [36mfrom[0m [32m"@prisma/client"[0m;
+  [90m  |[0m [31m[1m^[0m
+  [90m2 |[0m [36mimport[0m { [33mPrismaPg[0m } [36mfrom[0m [32m"@prisma/adapter-pg"[0m;
+  [90m3 |[0m
+  [90m4 |[0m [36mfunction[0m createPrismaClient() { {
+  page: [32m'/api/auth/me'[39m
+}
+[33m[1m⚠[22m[39m Blocked cross-origin request to Next.js dev resource /_next/webpack-hmr from "e3160217-31e3-4ac3-a304-dc010963d73a-00-2cem37urmxidc.riker.replit.dev".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['e3160217-31e3-4ac3-a304-dc010963d73a-00-2cem37urmxidc.riker.replit.dev'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET /api/videos?page=1&limit=24 [31m500[39m in 2.6s[2m (next.js: 2.5s, application-code: 107ms)[22m
+ GET /api/auth/me [31m500[39m in 2.6s[2m (next.js: 2.6s, application-code: 20ms)[22m
+[?25h
+[1G[0K⠙[1G[0K

@@ -1,0 +1,2991 @@
+
+> reps@0.1.0 dev
+> next dev --port 5000
+
+[1G[0K[1m[38;2;173;127;168m▲ Next.js 16.2.9[39m[22m (Turbopack)
+- Local:         http://localhost:5000
+- Network:       http://172.24.0.2:5000
+[32m[1m✓[22m[39m Ready in 336ms
+
+ GET / [32m200[39m in 664ms[2m (next.js: 200ms, proxy.ts: 237ms, application-code: 226ms)[22m
+ GET /api/auth/me [33m401[39m in 469ms[2m (next.js: 74ms, application-code: 395ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 708ms[2m (next.js: 204ms, application-code: 505ms)[22m
+ GET / [32m200[39m in 123ms[2m (next.js: 4ms, proxy.ts: 32ms, application-code: 87ms)[22m
+ GET /api/auth/me [33m401[39m in 30ms[2m (next.js: 10ms, application-code: 20ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 52ms[2m (next.js: 20ms, application-code: 32ms)[22m
+ GET /trending [32m200[39m in 830ms[2m (next.js: 791ms, proxy.ts: 5ms, application-code: 34ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 210ms[2m (next.js: 151ms, application-code: 59ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 20ms[2m (next.js: 4ms, application-code: 16ms)[22m
+ GET / [32m200[39m in 93ms[2m (next.js: 7ms, proxy.ts: 8ms, application-code: 77ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 31ms[2m (next.js: 4ms, application-code: 27ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 14ms[2m (next.js: 4ms, application-code: 10ms)[22m
+ GET /login?redirect=%2Fsettings [32m200[39m in 1096ms[2m (next.js: 1044ms, proxy.ts: 16ms, application-code: 36ms)[22m
+ GET / [32m200[39m in 84ms[2m (next.js: 11ms, proxy.ts: 10ms, application-code: 63ms)[22m
+ GET /api/auth/me [33m401[39m in 12ms[2m (next.js: 5ms, application-code: 7ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 38ms[2m (next.js: 3ms, application-code: 35ms)[22m
+[32m[1m✓[22m[39m Compiled in 5.6s
+[32m[1m✓[22m[39m Compiled in 897ms
+[32m[1m✓[22m[39m Compiled in 2s
+[32m[1m✓[22m[39m Compiled in 366ms
+[32m[1m✓[22m[39m Compiled in 155ms
+[32m[1m✓[22m[39m Compiled in 282ms
+ GET / [32m200[39m in 241ms[2m (next.js: 103ms, proxy.ts: 16ms, application-code: 122ms)[22m
+ GET /api/auth/me [33m401[39m in 38ms[2m (next.js: 20ms, application-code: 18ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 211ms[2m (next.js: 5ms, application-code: 207ms)[22m
+ GET /explore?category=Gaming [32m200[39m in 3.1s[2m (next.js: 2.9s, proxy.ts: 11ms, application-code: 126ms)[22m
+ GET /api/videos?limit=24&sort=recent&category=Gaming [32m200[39m in 257ms[2m (next.js: 6ms, application-code: 251ms)[22m
+ GET /api/videos?limit=24&sort=recent&category=Gaming [32m200[39m in 14ms[2m (next.js: 4ms, application-code: 10ms)[22m
+ GET / [32m200[39m in 44ms[2m (next.js: 8ms, proxy.ts: 12ms, application-code: 24ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 35ms[2m (next.js: 3ms, application-code: 32ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 11ms[2m (next.js: 2ms, application-code: 9ms)[22m
+ GET /trending [32m200[39m in 32ms[2m (next.js: 6ms, proxy.ts: 4ms, application-code: 22ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 13ms[2m (next.js: 3ms, application-code: 10ms)[22m
+ GET /trending [32m200[39m in 27ms[2m (next.js: 2ms, proxy.ts: 3ms, application-code: 22ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 8ms[2m (next.js: 1549µs, application-code: 6ms)[22m
+ GET /explore [32m200[39m in 26ms[2m (next.js: 4ms, proxy.ts: 3ms, application-code: 19ms)[22m
+ GET /api/videos?limit=24&sort=recent [32m200[39m in 10ms[2m (next.js: 1778µs, application-code: 8ms)[22m
+ GET /api/videos?limit=24&sort=recent [32m200[39m in 19ms[2m (next.js: 6ms, application-code: 13ms)[22m
+ GET /explore?category=Gaming [32m200[39m in 23ms[2m (next.js: 3ms, proxy.ts: 4ms, application-code: 16ms)[22m
+ GET /explore?category=Music [32m200[39m in 24ms[2m (next.js: 3ms, proxy.ts: 4ms, application-code: 17ms)[22m
+[32m[1m✓[22m[39m Compiled in 1844ms
+[32m[1m✓[22m[39m Compiled in 129ms
+[32m[1m✓[22m[39m Compiled in 117ms
+ GET / [32m200[39m in 30ms[2m (next.js: 5ms, proxy.ts: 4ms, application-code: 22ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 35ms[2m (next.js: 4ms, application-code: 32ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 8ms[2m (next.js: 1671µs, application-code: 6ms)[22m
+[32m[1m✓[22m[39m Compiled in 411ms
+[32m[1m✓[22m[39m Compiled in 74ms
+[32m[1m✓[22m[39m Compiled in 423ms
+[32m[1m✓[22m[39m Compiled in 698ms
+[32m[1m✓[22m[39m Compiled in 87ms
+[32m[1m✓[22m[39m Compiled in 85ms
+ GET / [32m200[39m in 182ms[2m (next.js: 12ms, proxy.ts: 17ms, application-code: 154ms)[22m
+ GET /api/auth/me [33m401[39m in 11ms[2m (next.js: 9ms, application-code: 2ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 78ms[2m (next.js: 3ms, application-code: 75ms)[22m
+ GET /login [32m200[39m in 370ms[2m (next.js: 5ms, proxy.ts: 4ms, application-code: 361ms)[22m
+ GET /api/auth/me [33m401[39m in 8ms[2m (next.js: 3ms, application-code: 5ms)[22m
+ GET /login?redirect=%2Fdashboard [32m200[39m in 44ms[2m (next.js: 2ms, proxy.ts: 3ms, application-code: 38ms)[22m
+ GET /api/auth/me [33m401[39m in 9ms[2m (next.js: 2ms, application-code: 7ms)[22m
+ GET /trending [32m200[39m in 44ms[2m (next.js: 10ms, proxy.ts: 6ms, application-code: 28ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 22ms[2m (next.js: 3ms, application-code: 19ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 9ms[2m (next.js: 1838µs, application-code: 7ms)[22m
+ GET / [32m200[39m in 27ms[2m (next.js: 5ms, proxy.ts: 4ms, application-code: 18ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 20ms[2m (next.js: 4ms, application-code: 16ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 14ms[2m (next.js: 3ms, application-code: 11ms)[22m
+ GET /explore [32m200[39m in 27ms[2m (next.js: 5ms, proxy.ts: 3ms, application-code: 18ms)[22m
+ GET /api/videos?limit=24&sort=recent [32m200[39m in 9ms[2m (next.js: 1699µs, application-code: 7ms)[22m
+ GET /api/videos?limit=24&sort=recent [32m200[39m in 9ms[2m (next.js: 2ms, application-code: 7ms)[22m
+ GET /trending [32m200[39m in 31ms[2m (next.js: 3ms, proxy.ts: 3ms, application-code: 25ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 10ms[2m (next.js: 3ms, application-code: 6ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 10ms[2m (next.js: 3ms, application-code: 7ms)[22m
+ GET /explore?category=Gaming [32m200[39m in 54ms[2m (next.js: 3ms, proxy.ts: 3ms, application-code: 48ms)[22m
+ GET /api/videos?limit=24&sort=recent&category=Gaming [32m200[39m in 12ms[2m (next.js: 2ms, application-code: 10ms)[22m
+ GET /api/videos?limit=24&sort=recent&category=Gaming [32m200[39m in 8ms[2m (next.js: 2ms, application-code: 6ms)[22m
+ GET /explore?category=Music [32m200[39m in 22ms[2m (next.js: 3ms, proxy.ts: 3ms, application-code: 17ms)[22m
+ GET /explore?category=Technology [32m200[39m in 20ms[2m (next.js: 2ms, proxy.ts: 3ms, application-code: 15ms)[22m
+ GET /explore?category=Technology [32m200[39m in 25ms[2m (next.js: 3ms, proxy.ts: 3ms, application-code: 19ms)[22m
+[32m[1m✓[22m[39m Compiled in 858ms
+[32m[1m✓[22m[39m Compiled in 4.5s
+ GET /explore?category=Technology [32m200[39m in 573ms[2m (next.js: 306ms, proxy.ts: 115ms, application-code: 153ms)[22m
+[32m[1m✓[22m[39m Compiled in 19ms
+ GET /explore?category=Technology [32m200[39m in 208ms[2m (next.js: 64ms, proxy.ts: 69ms, application-code: 75ms)[22m
+ GET /explore?category=Technology [32m200[39m in 22ms[2m (next.js: 3ms, proxy.ts: 4ms, application-code: 16ms)[22m
+ GET /explore?category=Technology [32m200[39m in 40ms[2m (next.js: 3ms, proxy.ts: 2ms, application-code: 35ms)[22m
+ GET /explore?category=Technology [32m200[39m in 34ms[2m (next.js: 3ms, proxy.ts: 3ms, application-code: 28ms)[22m
+ GET /explore?category=Technology [32m200[39m in 31ms[2m (next.js: 3ms, proxy.ts: 4ms, application-code: 24ms)[22m
+ GET /explore?category=Technology [32m200[39m in 23ms[2m (next.js: 3ms, proxy.ts: 3ms, application-code: 17ms)[22m
+ GET /explore?category=Technology [32m200[39m in 25ms[2m (next.js: 2ms, proxy.ts: 3ms, application-code: 20ms)[22m
+[32m[1m✓[22m[39m Compiled in 169ms
+ GET /explore?category=Technology [32m200[39m in 285ms[2m (next.js: 78ms, proxy.ts: 51ms, application-code: 157ms)[22m
+ GET /explore?category=Technology [32m200[39m in 29ms[2m (next.js: 4ms, proxy.ts: 5ms, application-code: 20ms)[22m
+ GET /explore?category=Technology [32m200[39m in 42ms[2m (next.js: 3ms, proxy.ts: 4ms, application-code: 35ms)[22m
+[32m[1m✓[22m[39m Compiled in 80ms
+[32m[1m✓[22m[39m Compiled in 88ms
+[32m[1m✓[22m[39m Compiled in 213ms
+ GET /explore?category=Technology [32m200[39m in 197ms[2m (next.js: 66ms, proxy.ts: 56ms, application-code: 75ms)[22m
+ GET /explore?category=Technology [32m200[39m in 27ms[2m (next.js: 3ms, proxy.ts: 3ms, application-code: 21ms)[22m
+ GET /explore?category=Technology [32m200[39m in 23ms[2m (next.js: 2ms, proxy.ts: 6ms, application-code: 15ms)[22m
+[32m[1m✓[22m[39m Compiled in 233ms
+ GET / [32m200[39m in 580ms[2m (next.js: 237ms, proxy.ts: 3ms, application-code: 340ms)[22m
+ GET /api/auth/me [33m401[39m in 131ms[2m (next.js: 120ms, application-code: 11ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 471ms[2m (next.js: 262ms, application-code: 209ms)[22m
+ GET /trending [32m200[39m in 240ms[2m (next.js: 170ms, proxy.ts: 5ms, application-code: 66ms)[22m
+ GET /api/auth/me [33m401[39m in 12ms[2m (next.js: 7ms, application-code: 5ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 77ms[2m (next.js: 33ms, application-code: 45ms)[22m
+ GET /explore [32m200[39m in 82ms[2m (next.js: 9ms, proxy.ts: 3ms, application-code: 70ms)[22m
+ GET /api/auth/me [33m401[39m in 6ms[2m (next.js: 2ms, application-code: 4ms)[22m
+ GET /api/videos?limit=24&sort=recent [32m200[39m in 16ms[2m (next.js: 1477µs, application-code: 14ms)[22m
+ GET / [32m200[39m in 30ms[2m (next.js: 6ms, proxy.ts: 6ms, application-code: 18ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 26ms[2m (next.js: 2ms, application-code: 23ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 14ms[2m (next.js: 1885µs, application-code: 12ms)[22m
+ GET /trending [32m200[39m in 36ms[2m (next.js: 4ms, proxy.ts: 10ms, application-code: 22ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 26ms[2m (next.js: 3ms, application-code: 23ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 13ms[2m (next.js: 2ms, application-code: 11ms)[22m
+ GET / [32m200[39m in 26ms[2m (next.js: 3ms, proxy.ts: 4ms, application-code: 19ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 23ms[2m (next.js: 2ms, application-code: 20ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 12ms[2m (next.js: 1739µs, application-code: 10ms)[22m
+[32m[1m✓[22m[39m Compiled in 79ms
+[32m[1m✓[22m[39m Compiled in 60ms
+[32m[1m✓[22m[39m Compiled in 52ms
+ GET /api/videos?page=1&limit=24&category=Gaming [32m200[39m in 53ms[2m (next.js: 6ms, application-code: 47ms)[22m
+ GET /api/videos?page=1&limit=24&category=Music [32m200[39m in 15ms[2m (next.js: 4ms, application-code: 12ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 14ms[2m (next.js: 4ms, application-code: 10ms)[22m
+[32m[1m✓[22m[39m Compiled in 4.3s
+ GET / [32m200[39m in 593ms[2m (next.js: 270ms, proxy.ts: 92ms, application-code: 230ms)[22m
+ GET / [32m200[39m in 566ms[2m (next.js: 24ms, proxy.ts: 469ms, application-code: 73ms)[22m
+ GET /api/auth/me [33m401[39m in 75ms[2m (next.js: 68ms, application-code: 7ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 128ms[2m (next.js: 38ms, application-code: 90ms)[22m
+[32m[1m✓[22m[39m Compiled in 304ms
+[32m[1m✓[22m[39m Compiled in 456ms
+[32m[1m✓[22m[39m Compiled in 395ms
+ GET /login?redirect=%2Fsettings [32m200[39m in 310ms[2m (next.js: 134ms, proxy.ts: 28ms, application-code: 147ms)[22m
+ GET /api/auth/me [33m401[39m in 29ms[2m (next.js: 7ms, application-code: 22ms)[22m
+ GET / [32m200[39m in 59ms[2m (next.js: 4ms, proxy.ts: 4ms, application-code: 51ms)[22m
+ GET /api/auth/me [33m401[39m in 5ms[2m (next.js: 1587µs, application-code: 4ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 63ms[2m (next.js: 1854µs, application-code: 61ms)[22m
+ GET /trending [32m200[39m in 299ms[2m (next.js: 253ms, proxy.ts: 9ms, application-code: 38ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 107ms[2m (next.js: 69ms, application-code: 38ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 11ms[2m (next.js: 3ms, application-code: 8ms)[22m
+ GET / [32m200[39m in 28ms[2m (next.js: 3ms, proxy.ts: 5ms, application-code: 21ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 23ms[2m (next.js: 6ms, application-code: 17ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 13ms[2m (next.js: 3ms, application-code: 11ms)[22m
+ GET /trending [32m200[39m in 143ms[2m (next.js: 54ms, proxy.ts: 5ms, application-code: 84ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 11ms[2m (next.js: 3ms, application-code: 9ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 11ms[2m (next.js: 3ms, application-code: 8ms)[22m
+ GET / [32m200[39m in 44ms[2m (next.js: 3ms, proxy.ts: 10ms, application-code: 32ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 18ms[2m (next.js: 8ms, application-code: 10ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 11ms[2m (next.js: 3ms, application-code: 9ms)[22m
+ GET /trending [32m200[39m in 142ms[2m (next.js: 21ms, proxy.ts: 8ms, application-code: 113ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 104ms[2m (next.js: 6ms, application-code: 98ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 11ms[2m (next.js: 4ms, application-code: 7ms)[22m
+ GET / [32m200[39m in 49ms[2m (next.js: 5ms, proxy.ts: 6ms, application-code: 37ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 25ms[2m (next.js: 7ms, application-code: 19ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 12ms[2m (next.js: 2ms, application-code: 10ms)[22m
+ GET /trending [32m200[39m in 29ms[2m (next.js: 2ms, proxy.ts: 7ms, application-code: 20ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 13ms[2m (next.js: 2ms, application-code: 11ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 10ms[2m (next.js: 2ms, application-code: 8ms)[22m
+ GET / [32m200[39m in 27ms[2m (next.js: 4ms, proxy.ts: 6ms, application-code: 17ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 13ms[2m (next.js: 1985µs, application-code: 11ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 10ms[2m (next.js: 3ms, application-code: 7ms)[22m
+ GET /trending [32m200[39m in 28ms[2m (next.js: 3ms, proxy.ts: 4ms, application-code: 21ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 21ms[2m (next.js: 1939µs, application-code: 19ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 11ms[2m (next.js: 2ms, application-code: 9ms)[22m
+ GET /explore [32m200[39m in 271ms[2m (next.js: 244ms, proxy.ts: 3ms, application-code: 24ms)[22m
+ GET /api/videos?limit=24&sort=recent [32m200[39m in 18ms[2m (next.js: 2ms, application-code: 16ms)[22m
+ GET /api/videos?limit=24&sort=recent [32m200[39m in 11ms[2m (next.js: 3ms, application-code: 8ms)[22m
+ GET /explore?category=Gaming [32m200[39m in 34ms[2m (next.js: 4ms, proxy.ts: 4ms, application-code: 27ms)[22m
+ GET /explore?category=Gaming [32m200[39m in 64ms[2m (next.js: 4ms, proxy.ts: 4ms, application-code: 56ms)[22m
+ GET /login?redirect=%2Fsettings [32m200[39m in 26ms[2m (next.js: 3ms, proxy.ts: 4ms, application-code: 19ms)[22m
+[37m[1m○[22m[39m Compiling /register ...
+ GET /register [32m200[39m in 4.1s[2m (next.js: 4.1s, proxy.ts: 3ms, application-code: 19ms)[22m
+ GET /register [32m200[39m in 31ms[2m (next.js: 6ms, proxy.ts: 6ms, application-code: 19ms)[22m
+[32m[1m✓[22m[39m Compiled in 1181ms
+[32m[1m✓[22m[39m Compiled in 189ms
+[32m[1m✓[22m[39m Compiled in 243ms
+ POST /api/auth/register [32m201[39m in 3.0s[2m (next.js: 2.4s, application-code: 578ms)[22m
+ GET / [32m200[39m in 30ms[2m (next.js: 3ms, proxy.ts: 9ms, application-code: 18ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 17ms[2m (next.js: 1812µs, application-code: 15ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 26ms[2m (next.js: 7ms, application-code: 19ms)[22m
+ GET /settings [32m200[39m in 1169ms[2m (next.js: 1133ms, proxy.ts: 7ms, application-code: 30ms)[22m
+[32m[1m✓[22m[39m Compiled in 47ms
+[36m[browser][39m ./components/layout/Navbar.tsx:77:20
+Expected '</', got 'jsx text'
+  75 |         <div className="flex items-center gap-1 shrink-0">
+  76 |             {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w...
+> 77 |           </button>
+     |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 78 |
+     | ^
+> 79 |           {user ? (
+     | ^^^^^^^^^^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:77:20
+Expected '</', got 'jsx text'
+  [90m75 |[0m         <div className=[32m"flex items-center gap-1 shrink-0"[0m>
+  [90m76 |[0m             {isDark ? <[33mSun[0m className=[32m"w-4 h-4"[0m /> : <[33mMoon[0m className=[32m"w...[0m
+[31m[1m>[0m [90m77 |[0m           </button>
+  [90m   |[0m                    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m78 |[0m
+  [90m   |[0m [31m[1m^[0m
+[31m[1m>[0m [90m79 |[0m           {user ? (
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+  [90m80 |[0m             <>
+  [90m81 |[0m               <[33mLink[0m
+  [90m82 |[0m                 href=[32m"/upload"[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Server Component]
+
+
+[36m[browser][39m ./components/layout/Navbar.tsx:77:20
+Expected '</', got 'jsx text'
+  75 |         <div className="flex items-center gap-1 shrink-0">
+  76 |             {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w...
+> 77 |           </button>
+     |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 78 |
+     | ^
+> 79 |           {user ? (
+     | ^^^^^^^^^^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:77:20
+Expected '</', got 'jsx text'
+  75 |         <div className="flex items-center gap-1 shrink-0">
+  76 |             {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w...
+> 77 |           </button>
+     |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 78 |
+     | ^
+> 79 |           {user ? (
+     | ^^^^^^^^^^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+ GET /settings [31m500[39m in 1066ms[2m (next.js: 696ms, proxy.ts: 166ms, application-code: 204ms)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:77:20
+Expected '</', got 'jsx text'
+  [90m75 |[0m         <div className=[32m"flex items-center gap-1 shrink-0"[0m>
+  [90m76 |[0m             {isDark ? <[33mSun[0m className=[32m"w-4 h-4"[0m /> : <[33mMoon[0m className=[32m"w...[0m
+[31m[1m>[0m [90m77 |[0m           </button>
+  [90m   |[0m                    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m78 |[0m
+  [90m   |[0m [31m[1m^[0m
+[31m[1m>[0m [90m79 |[0m           {user ? (
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+  [90m80 |[0m             <>
+  [90m81 |[0m               <[33mLink[0m
+  [90m82 |[0m                 href=[32m"/upload"[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Server Component]
+
+
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:77:20
+Expected '</', got 'jsx text'
+  [90m75 |[0m         <div className=[32m"flex items-center gap-1 shrink-0"[0m>
+  [90m76 |[0m             {isDark ? <[33mSun[0m className=[32m"w-4 h-4"[0m /> : <[33mMoon[0m className=[32m"w...[0m
+[31m[1m>[0m [90m77 |[0m           </button>
+  [90m   |[0m                    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m78 |[0m
+  [90m   |[0m [31m[1m^[0m
+[31m[1m>[0m [90m79 |[0m           {user ? (
+  [90m   |[0m [31m[1m^^^^^^^^^^[0m
+  [90m80 |[0m             <>
+  [90m81 |[0m               <[33mLink[0m
+  [90m82 |[0m                 href=[32m"/upload"[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Server Component]
+
+
+ GET /settings [31m500[39m in 31ms[2m (next.js: 20ms, proxy.ts: 5ms, application-code: 6ms)[22m
+ GET /settings [31m500[39m in 32ms[2m (next.js: 14ms, proxy.ts: 4ms, application-code: 13ms)[22m
+[36m[browser][39m [31mUncaught Error: ./components/layout/Navbar.tsx:77:20
+Expected '</', got 'jsx text'
+  75 |         <div className="flex items-center gap-1 shrink-0">
+  76 |             {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w...
+> 77 |           </button>
+     |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 78 |
+     | ^
+> 79 |           {user ? (
+     | ^^^^^^^^^^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+[39m
+[31m    at <unknown> (Error: ./components/layout/Navbar.tsx:77:20)
+    at <unknown> (Error: (./components/layout/Navbar.tsx:77:20)[39m
+[36m[browser][39m ./components/layout/Navbar.tsx:77:20
+Expected '</', got 'jsx text'
+  75 |         <div className="flex items-center gap-1 shrink-0">
+  76 |             {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w...
+> 77 |           </button>
+     |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 78 |
+     | ^
+> 79 |           {user ? (
+     | ^^^^^^^^^^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:77:20
+Expected '</', got 'jsx text'
+  75 |         <div className="flex items-center gap-1 shrink-0">
+  76 |             {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w...
+> 77 |           </button>
+     |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 78 |
+     | ^
+> 79 |           {user ? (
+     | ^^^^^^^^^^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:77:20
+Expected '</', got 'jsx text'
+  75 |         <div className="flex items-center gap-1 shrink-0">
+  76 |             {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w...
+> 77 |           </button>
+     |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 78 |
+     | ^
+> 79 |           {user ? (
+     | ^^^^^^^^^^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:77:20
+Expected '</', got 'jsx text'
+  75 |         <div className="flex items-center gap-1 shrink-0">
+  76 |             {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w...
+> 77 |           </button>
+     |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 78 |
+     | ^
+> 79 |           {user ? (
+     | ^^^^^^^^^^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:77:20
+Expected '</', got 'jsx text'
+  75 |         <div className="flex items-center gap-1 shrink-0">
+  76 |             {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w...
+> 77 |           </button>
+     |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 78 |
+     | ^
+> 79 |           {user ? (
+     | ^^^^^^^^^^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:77:20
+Expected '</', got 'jsx text'
+  75 |         <div className="flex items-center gap-1 shrink-0">
+  76 |             {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w...
+> 77 |           </button>
+     |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 78 |
+     | ^
+> 79 |           {user ? (
+     | ^^^^^^^^^^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:79:11
+Expected '</', got '{'
+  77 |           </butt
+  78 |
+> 79 |           {user ? (
+     |           ^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:79:11
+Expected '</', got '{'
+  [90m77 |[0m           </butt
+  [90m78 |[0m
+[31m[1m>[0m [90m79 |[0m           {user ? (
+  [90m   |[0m           [31m[1m^[0m
+  [90m80 |[0m             <>
+  [90m81 |[0m               <[33mLink[0m
+  [90m82 |[0m                 href=[32m"/upload"[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Server Component]
+
+
+ GET /settings [31m500[39m in 122ms[2m (next.js: 13ms, proxy.ts: 99ms, application-code: 10ms)[22m
+[36m[browser][39m [31mUncaught Error: ./components/layout/Navbar.tsx:79:11
+Expected '</', got '{'
+  77 |           </butt
+  78 |
+> 79 |           {user ? (
+     |           ^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+[39m
+[31m    at <unknown> (Error: ./components/layout/Navbar.tsx:79:11)
+    at <unknown> (Error: (./components/layout/Navbar.tsx:79:11)[39m
+[36m[browser][39m ./components/layout/Navbar.tsx:79:11
+Expected '</', got '{'
+  77 |           </butt
+  78 |
+> 79 |           {user ? (
+     |           ^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:79:11
+Expected '</', got '{'
+  77 |           </butt
+  78 |
+> 79 |           {user ? (
+     |           ^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:79:11
+Expected '</', got '{'
+  77 |           </butt
+  78 |
+> 79 |           {user ? (
+     |           ^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:79:11
+Expected '</', got '{'
+  77 |           </butt
+  78 |
+> 79 |           {user ? (
+     |           ^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:79:11
+Expected '</', got '{'
+  77 |           </butt
+  78 |
+> 79 |           {user ? (
+     |           ^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:79:11
+Expected '</', got '{'
+  77 |           </b
+  78 |
+> 79 |           {user ? (
+     |           ^
+  80 |             <>
+  81 |               <Link
+  82 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:78:11
+Expected '</', got '{'
+  76 |             {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w...
+  77 |
+> 78 |           {user ? (
+     |           ^
+  79 |             <>
+  80 |               <Link
+  81 |                 href="/upload"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[32m[1m✓[22m[39m Compiled in 103ms
+ GET /settings [32m200[39m in 304ms[2m (next.js: 114ms, proxy.ts: 49ms, application-code: 141ms)[22m
+ GET /settings [32m200[39m in 63ms[2m (next.js: 3ms, proxy.ts: 12ms, application-code: 47ms)[22m
+ GET /api/auth/me [32m200[39m in 132ms[2m (next.js: 81ms, application-code: 51ms)[22m
+ GET / [32m200[39m in 48ms[2m (next.js: 27ms, proxy.ts: 4ms, application-code: 17ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 62ms[2m (next.js: 41ms, application-code: 21ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 20ms[2m (next.js: 4ms, application-code: 16ms)[22m
+[32m[1m✓[22m[39m Compiled in 110ms
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  [90m81 |[0m                 <[33mUpload[0m className=[32m"w-3.5 h-3.5"[0m />
+  [90m82 |[0m                 [33mUpload[0m
+[31m[1m>[0m [90m83 |[0m               </[33mLink[0m>
+  [90m   |[0m                 [31m[1m^^^^[0m
+  [90m84 |[0m
+  [90m85 |[0m               <[33mLink[0m
+  [90m86 |[0m                 href=[32m"/notifications"[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+ GET / [31m500[39m in 63ms[2m (next.js: 9ms, proxy.ts: 44ms, application-code: 9ms)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  [90m81 |[0m                 <[33mUpload[0m className=[32m"w-3.5 h-3.5"[0m />
+  [90m82 |[0m                 [33mUpload[0m
+[31m[1m>[0m [90m83 |[0m               </[33mLink[0m>
+  [90m   |[0m                 [31m[1m^^^^[0m
+  [90m84 |[0m
+  [90m85 |[0m               <[33mLink[0m
+  [90m86 |[0m                 href=[32m"/notifications"[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+ GET / [31m500[39m in 32ms[2m (next.js: 15ms, proxy.ts: 3ms, application-code: 13ms)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  [90m81 |[0m                 <[33mUpload[0m className=[32m"w-3.5 h-3.5"[0m />
+  [90m82 |[0m                 [33mUpload[0m
+[31m[1m>[0m [90m83 |[0m               </[33mLink[0m>
+  [90m   |[0m                 [31m[1m^^^^[0m
+  [90m84 |[0m
+  [90m85 |[0m               <[33mLink[0m
+  [90m86 |[0m                 href=[32m"/notifications"[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+ GET / [31m500[39m in 49ms[2m (next.js: 20ms, proxy.ts: 19ms, application-code: 10ms)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  [90m81 |[0m                 <[33mUpload[0m className=[32m"w-3.5 h-3.5"[0m />
+  [90m82 |[0m                 [33mUpload[0m
+[31m[1m>[0m [90m83 |[0m               </[33mLink[0m>
+  [90m   |[0m                 [31m[1m^^^^[0m
+  [90m84 |[0m
+  [90m85 |[0m               <[33mLink[0m
+  [90m86 |[0m                 href=[32m"/notifications"[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+ GET / [31m500[39m in 20ms[2m (next.js: 9ms, proxy.ts: 3ms, application-code: 8ms)[22m
+[36m[browser][39m [31mUncaught Error: ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+[39m
+[31m    at <unknown> (Error: ./components/layout/Navbar.tsx:83:17)
+    at <unknown> (Error: (./components/layout/Navbar.tsx:83:17)[39m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  [90m81 |[0m                 <[33mUpload[0m className=[32m"w-3.5 h-3.5"[0m />
+  [90m82 |[0m                 [33mUpload[0m
+[31m[1m>[0m [90m83 |[0m               </[33mLink[0m>
+  [90m   |[0m                 [31m[1m^^^^[0m
+  [90m84 |[0m
+  [90m85 |[0m               <[33mLink[0m
+  [90m86 |[0m                 href=[32m"/notifications"[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+ GET / [31m500[39m in 27ms[2m (next.js: 9ms, proxy.ts: 7ms, application-code: 11ms)[22m
+[36m[browser][39m [31mUncaught Error: ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+[39m
+[31m    at <unknown> (Error: ./components/layout/Navbar.tsx:83:17)
+    at <unknown> (Error: (./components/layout/Navbar.tsx:83:17)[39m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:79:22
+Expected '</', got 'jsx text'
+  77 |                 <Upload className="w-3.5 h-3.5" />
+  78 |                 Upload
+> 79 |               </Link>
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 80 |
+     | ^
+> 81 |               <Link
+     | ^^^^^^^^^^^^^^
+  82 |                 href="/notifications"
+  83 |                 className="relative p-1.5 rounded-md hover:bg-zinc-800...
+  84 |               >
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:79:22
+Expected '</', got 'jsx text'
+  [90m77 |[0m                 <[33mUpload[0m className=[32m"w-3.5 h-3.5"[0m />
+  [90m78 |[0m                 [33mUpload[0m
+[31m[1m>[0m [90m79 |[0m               </[33mLink[0m>
+  [90m   |[0m                      [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m80 |[0m
+  [90m   |[0m [31m[1m^[0m
+[31m[1m>[0m [90m81 |[0m               <[33mLink[0m
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^[0m
+  [90m82 |[0m                 href=[32m"/notifications"[0m
+  [90m83 |[0m                 className=[32m"relative p-1.5 rounded-md hover:bg-zinc-800...[0m
+  [90m84 |[0m               >
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+ GET / [31m500[39m in 73ms[2m (next.js: 16ms, proxy.ts: 50ms, application-code: 8ms)[22m
+[36m[browser][39m [31mUncaught Error: ./components/layout/Navbar.tsx:79:22
+Expected '</', got 'jsx text'
+  77 |                 <Upload className="w-3.5 h-3.5" />
+  78 |                 Upload
+> 79 |               </Link>
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 80 |
+     | ^
+> 81 |               <Link
+     | ^^^^^^^^^^^^^^
+  82 |                 href="/notifications"
+  83 |                 className="relative p-1.5 rounded-md hover:bg-zinc-800...
+  84 |               >
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+[39m
+[31m    at <unknown> (Error: ./components/layout/Navbar.tsx:79:22)
+    at <unknown> (Error: (./components/layout/Navbar.tsx:79:22)[39m
+[36m[browser][39m ./components/layout/Navbar.tsx:79:22
+Expected '</', got 'jsx text'
+  77 |                 <Upload className="w-3.5 h-3.5" />
+  78 |                 Upload
+> 79 |               </Link>
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 80 |
+     | ^
+> 81 |               <Link
+     | ^^^^^^^^^^^^^^
+  82 |                 href="/notifications"
+  83 |                 className="relative p-1.5 rounded-md hover:bg-zinc-800...
+  84 |               >
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:79:22
+Expected '</', got 'jsx text'
+  77 |                 <Upload className="w-3.5 h-3.5" />
+  78 |                 Upload
+> 79 |               </Link>
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 80 |
+     | ^
+> 81 |               <Link
+     | ^^^^^^^^^^^^^^
+  82 |                 href="/notifications"
+  83 |                 className="relative p-1.5 rounded-md hover:bg-zinc-800...
+  84 |               >
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:79:22
+Expected '</', got 'jsx text'
+  77 |                 <Upload className="w-3.5 h-3.5" />
+  78 |                 Upload
+> 79 |               </Link>
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 80 |
+     | ^
+> 81 |               <Link
+     | ^^^^^^^^^^^^^^
+  82 |                 href="/notifications"
+  83 |                 className="relative p-1.5 rounded-md hover:bg-zinc-800...
+  84 |               >
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:79:22
+Expected '</', got 'jsx text'
+  77 |                 <Upload className="w-3.5 h-3.5" />
+  78 |                 Upload
+> 79 |               </Link>
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 80 |
+     | ^
+> 81 |               <Link
+     | ^^^^^^^^^^^^^^
+  82 |                 href="/notifications"
+  83 |                 className="relative p-1.5 rounded-md hover:bg-zinc-800...
+  84 |               >
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:79:22
+Expected '</', got 'jsx text'
+  77 |                 <Upload className="w-3.5 h-3.5" />
+  78 |                 Upload
+> 79 |               </Link>
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 80 |
+     | ^
+> 81 |               <Link
+     | ^^^^^^^^^^^^^^
+  82 |                 href="/notifications"
+  83 |                 className="relative p-1.5 rounded-md hover:bg-zinc-800...
+  84 |               >
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:80:22
+Expected '</', got 'jsx text'
+  78 |                 <Upload className="w-3.5 h-3.5" />
+  79 |                 Upload
+> 80 |               </Link>
+     |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 81 |
+     | ^
+> 82 |               <Link
+     | ^^^^^^^^^^^^^^
+  83 |                 href="/notifications"
+  84 |                 className="relative p-1.5 rounded-md hover:bg-zinc-800...
+  85 |               >
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  [90m81 |[0m                 <[33mUpload[0m className=[32m"w-3.5 h-3.5"[0m />
+  [90m82 |[0m                 [33mUpload[0m
+[31m[1m>[0m [90m83 |[0m               </[33mLink[0m>
+  [90m   |[0m                 [31m[1m^^^^[0m
+  [90m84 |[0m
+  [90m85 |[0m               <[33mLink[0m
+  [90m86 |[0m                 href=[32m"/notifications"[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+ GET / [31m500[39m in 86ms[2m (next.js: 19ms, proxy.ts: 59ms, application-code: 8ms)[22m
+[32m[1m✓[22m[39m Compiled in 70ms
+[36m[browser][39m [31mUncaught Error: ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+[39m
+[31m    at <unknown> (Error: ./components/layout/Navbar.tsx:83:17)
+    at <unknown> (Error: (./components/layout/Navbar.tsx:83:17)[39m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:17
+Expected '</', got 'ident'
+  81 |                 <Upload className="w-3.5 h-3.5" />
+  82 |                 Upload
+> 83 |               </Link>
+     |                 ^^^^
+  84 |
+  85 |               <Link
+  86 |                 href="/notifications"
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+ GET / [32m200[39m in 217ms[2m (next.js: 60ms, proxy.ts: 3ms, application-code: 154ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 113ms[2m (next.js: 48ms, application-code: 65ms)[22m
+ GET /api/auth/me [32m200[39m in 58ms[2m (next.js: 30ms, application-code: 29ms)[22m
+[32m[1m✓[22m[39m Compiled in 105ms
+[36m[browser][39m ./components/layout/Navbar.tsx:137:15
+Expression expected
+  135 |                 )}
+  136 |               </div>
+> 137 |             </>
+      |               ^
+  138 |           ) : (
+  139 |             <div className="flex items-center gap-2">
+  140 |               <Link
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:137:15
+Expression expected
+  [90m135 |[0m                 )}
+  [90m136 |[0m               </div>
+[31m[1m>[0m [90m137 |[0m             </>
+  [90m    |[0m               [31m[1m^[0m
+  [90m138 |[0m           ) : (
+  [90m139 |[0m             <div className=[32m"flex items-center gap-2"[0m>
+  [90m140 |[0m               <[33mLink[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+ GET / [31m500[39m in 77ms[2m (next.js: 15ms, proxy.ts: 51ms, application-code: 11ms)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:137:15
+Expression expected
+  [90m135 |[0m                 )}
+  [90m136 |[0m               </div>
+[31m[1m>[0m [90m137 |[0m             </>
+  [90m    |[0m               [31m[1m^[0m
+  [90m138 |[0m           ) : (
+  [90m139 |[0m             <div className=[32m"flex items-center gap-2"[0m>
+  [90m140 |[0m               <[33mLink[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+ GET / [31m500[39m in 25ms[2m (next.js: 12ms, proxy.ts: 4ms, application-code: 10ms)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:137:15
+Expression expected
+  [90m135 |[0m                 )}
+  [90m136 |[0m               </div>
+[31m[1m>[0m [90m137 |[0m             </>
+  [90m    |[0m               [31m[1m^[0m
+  [90m138 |[0m           ) : (
+  [90m139 |[0m             <div className=[32m"flex items-center gap-2"[0m>
+  [90m140 |[0m               <[33mLink[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+[36m[browser][39m ./components/layout/Navbar.tsx:137:15
+Expression expected
+  135 |                 )}
+  136 |               </div>
+> 137 |             </>
+      |               ^
+  138 |           ) : (
+  139 |             <div className="flex items-center gap-2">
+  140 |               <Link
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+ GET / [31m500[39m in 28ms[2m (next.js: 8ms, proxy.ts: 12ms, application-code: 8ms)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:137:15
+Expression expected
+  [90m135 |[0m                 )}
+  [90m136 |[0m               </div>
+[31m[1m>[0m [90m137 |[0m             </>
+  [90m    |[0m               [31m[1m^[0m
+  [90m138 |[0m           ) : (
+  [90m139 |[0m             <div className=[32m"flex items-center gap-2"[0m>
+  [90m140 |[0m               <[33mLink[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+ GET / [31m500[39m in 20ms[2m (next.js: 6ms, proxy.ts: 3ms, application-code: 11ms)[22m
+[36m[browser][39m [31mUncaught Error: ./components/layout/Navbar.tsx:137:15
+Expression expected
+  135 |                 )}
+  136 |               </div>
+> 137 |             </>
+      |               ^
+  138 |           ) : (
+  139 |             <div className="flex items-center gap-2">
+  140 |               <Link
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+[39m
+[31m    at <unknown> (Error: ./components/layout/Navbar.tsx:137:15)
+    at <unknown> (Error: (./components/layout/Navbar.tsx:137:15)[39m
+[36m[browser][39m ./components/layout/Navbar.tsx:137:15
+Expression expected
+  135 |                 )}
+  136 |               </div>
+> 137 |             </>
+      |               ^
+  138 |           ) : (
+  139 |             <div className="flex items-center gap-2">
+  140 |               <Link
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:137:15
+Expression expected
+  135 |                 )}
+  136 |               </div>
+> 137 |             </>
+      |               ^
+  138 |           ) : (
+  139 |             <div className="flex items-center gap-2">
+  140 |               <Link
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:137:15
+Expression expected
+  135 |                 )}
+  136 |               </div>
+> 137 |             </>
+      |               ^
+  138 |           ) : (
+  139 |             <div className="flex items-center gap-2">
+  140 |               <Link
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:137:15
+Expression expected
+  135 |                 )}
+  136 |               </div>
+> 137 |             </>
+      |               ^
+  138 |           ) : (
+  139 |             <div className="flex items-center gap-2">
+  140 |               <Link
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:137:15
+Expression expected
+  135 |                 )}
+  136 |               </div>
+> 137 |             </>
+      |               ^
+  138 |           ) : (
+  139 |             <div className="flex items-center gap-2">
+  140 |               <Link
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:137:15
+Expression expected
+  [90m135 |[0m                 )}
+  [90m136 |[0m               </div>
+[31m[1m>[0m [90m137 |[0m             </>
+  [90m    |[0m               [31m[1m^[0m
+  [90m138 |[0m           ) : (
+  [90m139 |[0m             <div className=[32m"flex items-center gap-2"[0m>
+  [90m140 |[0m               <[33mLink[0m
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+ GET / [31m500[39m in 19ms[2m (next.js: 8ms, proxy.ts: 3ms, application-code: 8ms)[22m
+[36m[browser][39m [31mUncaught Error: ./components/layout/Navbar.tsx:137:15
+Expression expected
+  135 |                 )}
+  136 |               </div>
+> 137 |             </>
+      |               ^
+  138 |           ) : (
+  139 |             <div className="flex items-center gap-2">
+  140 |               <Link
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+[39m
+[31m    at <unknown> (Error: ./components/layout/Navbar.tsx:137:15)
+    at <unknown> (Error: (./components/layout/Navbar.tsx:137:15)[39m
+[36m[browser][39m ./components/layout/Navbar.tsx:137:15
+Expression expected
+  135 |                 )}
+  136 |               </div>
+> 137 |             </>
+      |               ^
+  138 |           ) : (
+  139 |             <div className="flex items-center gap-2">
+  140 |               <Link
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:137:15
+Expression expected
+  135 |                 )}
+  136 |               </div>
+> 137 |             </>
+      |               ^
+  138 |           ) : (
+  139 |             <div className="flex items-center gap-2">
+  140 |               <Link
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:137:15
+Expression expected
+  135 |                 )}
+  136 |               </div>
+> 137 |             </>
+      |               ^
+  138 |           ) : (
+  139 |             <div className="flex items-center gap-2">
+  140 |               <Link
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:137:15
+Expression expected
+  135 |                 )}
+  136 |               </div>
+> 137 |             </>
+      |               ^
+  138 |           ) : (
+  139 |             <div className="flex items-center gap-2">
+  140 |               <Link
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:137:15
+Expression expected
+  135 |                 )}
+  136 |               </div>
+> 137 |             </>
+      |               ^
+  138 |           ) : (
+  139 |             <div className="flex items-center gap-2">
+  140 |               <Link
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[32m[1m✓[22m[39m Compiled in 115ms
+ GET / [32m200[39m in 282ms[2m (next.js: 75ms, proxy.ts: 51ms, application-code: 156ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 121ms[2m (next.js: 53ms, application-code: 67ms)[22m
+ GET /api/auth/me [32m200[39m in 61ms[2m (next.js: 26ms, application-code: 35ms)[22m
+ GET / [32m200[39m in 60ms[2m (next.js: 4ms, proxy.ts: 5ms, application-code: 51ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 17ms[2m (next.js: 4ms, application-code: 14ms)[22m
+ GET /api/auth/me [32m200[39m in 13ms[2m (next.js: 2ms, application-code: 11ms)[22m
+[32m[1m✓[22m[39m Compiled in 90ms
+[36m[browser][39m ./components/layout/Navbar.tsx:83:11
+Expression expected
+  81 |           >
+  82 |             {isDark ? 
+> 83 |           </button>
+     |           ^
+  84 |
+  85 |           {user ? (
+  86 |             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:12
+Unterminated regexp literal
+  81 |           >
+  82 |             {isDark ? 
+> 83 |           </button>
+     |            ^^^^^^^^
+  84 |
+  85 |           {user ? (
+  86 |             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:83:11
+Expression expected
+  [90m81 |[0m           >
+  [90m82 |[0m             {isDark ? 
+[31m[1m>[0m [90m83 |[0m           </button>
+  [90m   |[0m           [31m[1m^[0m
+  [90m84 |[0m
+  [90m85 |[0m           {user ? (
+  [90m86 |[0m             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+
+./components/layout/Navbar.tsx:83:12
+Unterminated regexp literal
+  [90m81 |[0m           >
+  [90m82 |[0m             {isDark ? 
+[31m[1m>[0m [90m83 |[0m           </button>
+  [90m   |[0m            [31m[1m^^^^^^^^[0m
+  [90m84 |[0m
+  [90m85 |[0m           {user ? (
+  [90m86 |[0m             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+ GET / [31m500[39m in 84ms[2m (next.js: 16ms, proxy.ts: 58ms, application-code: 10ms)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:83:11
+Expression expected
+  [90m81 |[0m           >
+  [90m82 |[0m             {isDark ? 
+[31m[1m>[0m [90m83 |[0m           </button>
+  [90m   |[0m           [31m[1m^[0m
+  [90m84 |[0m
+  [90m85 |[0m           {user ? (
+  [90m86 |[0m             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+
+./components/layout/Navbar.tsx:83:12
+Unterminated regexp literal
+  [90m81 |[0m           >
+  [90m82 |[0m             {isDark ? 
+[31m[1m>[0m [90m83 |[0m           </button>
+  [90m   |[0m            [31m[1m^^^^^^^^[0m
+  [90m84 |[0m
+  [90m85 |[0m           {user ? (
+  [90m86 |[0m             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+ GET / [31m500[39m in 21ms[2m (next.js: 6ms, proxy.ts: 3ms, application-code: 12ms)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:11
+Expression expected
+  81 |           >
+  82 |             {isDark ? 
+> 83 |           </button>
+     |           ^
+  84 |
+  85 |           {user ? (
+  86 |             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:12
+Unterminated regexp literal
+  81 |           >
+  82 |             {isDark ? 
+> 83 |           </button>
+     |            ^^^^^^^^
+  84 |
+  85 |           {user ? (
+  86 |             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:83:11
+Expression expected
+  [90m81 |[0m           >
+  [90m82 |[0m             {isDark ? 
+[31m[1m>[0m [90m83 |[0m           </button>
+  [90m   |[0m           [31m[1m^[0m
+  [90m84 |[0m
+  [90m85 |[0m           {user ? (
+  [90m86 |[0m             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+
+./components/layout/Navbar.tsx:83:12
+Unterminated regexp literal
+  [90m81 |[0m           >
+  [90m82 |[0m             {isDark ? 
+[31m[1m>[0m [90m83 |[0m           </button>
+  [90m   |[0m            [31m[1m^^^^^^^^[0m
+  [90m84 |[0m
+  [90m85 |[0m           {user ? (
+  [90m86 |[0m             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+ GET / [31m500[39m in 24ms[2m (next.js: 11ms, proxy.ts: 5ms, application-code: 8ms)[22m
+[31m[1m⨯[22m[39m ./components/layout/Navbar.tsx:83:11
+Expression expected
+  [90m81 |[0m           >
+  [90m82 |[0m             {isDark ? 
+[31m[1m>[0m [90m83 |[0m           </button>
+  [90m   |[0m           [31m[1m^[0m
+  [90m84 |[0m
+  [90m85 |[0m           {user ? (
+  [90m86 |[0m             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+
+./components/layout/Navbar.tsx:83:12
+Unterminated regexp literal
+  [90m81 |[0m           >
+  [90m82 |[0m             {isDark ? 
+[31m[1m>[0m [90m83 |[0m           </button>
+  [90m   |[0m            [31m[1m^^^^^^^^[0m
+  [90m84 |[0m
+  [90m85 |[0m           {user ? (
+  [90m86 |[0m             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+
+ GET / [31m500[39m in 26ms[2m (next.js: 9ms, proxy.ts: 3ms, application-code: 14ms)[22m
+[36m[browser][39m [31mUncaught Error: ./components/layout/Navbar.tsx:83:11
+Expression expected
+  81 |           >
+  82 |             {isDark ? 
+> 83 |           </button>
+     |           ^
+  84 |
+  85 |           {user ? (
+  86 |             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+[39m
+[31m    at <unknown> (Error: ./components/layout/Navbar.tsx:83:11)
+    at <unknown> (Error: (./components/layout/Navbar.tsx:83:11)[39m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:11
+Expression expected
+  81 |           >
+  82 |             {isDark ? 
+> 83 |           </button>
+     |           ^
+  84 |
+  85 |           {user ? (
+  86 |             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:12
+Unterminated regexp literal
+  81 |           >
+  82 |             {isDark ? 
+> 83 |           </button>
+     |            ^^^^^^^^
+  84 |
+  85 |           {user ? (
+  86 |             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:11
+Expression expected
+  81 |           >
+  82 |             {isDark ? 
+> 83 |           </button>
+     |           ^
+  84 |
+  85 |           {user ? (
+  86 |             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:12
+Unterminated regexp literal
+  81 |           >
+  82 |             {isDark ? 
+> 83 |           </button>
+     |            ^^^^^^^^
+  84 |
+  85 |           {user ? (
+  86 |             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Client Component Browser]
+    ./app/trending/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Client Component SSR]
+    ./app/trending/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:11
+Expression expected
+  81 |           >
+  82 |             {isDark ? 
+> 83 |           </button>
+     |           ^
+  84 |
+  85 |           {user ? (
+  86 |             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:12
+Unterminated regexp literal
+  81 |           >
+  82 |             {isDark ? 
+> 83 |           </button>
+     |            ^^^^^^^^
+  84 |
+  85 |           {user ? (
+  86 |             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Client Component Browser]
+    ./app/explore/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Client Component SSR]
+    ./app/explore/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:11
+Expression expected
+  81 |           >
+  82 |             {isDark ? 
+> 83 |           </button>
+     |           ^
+  84 |
+  85 |           {user ? (
+  86 |             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:12
+Unterminated regexp literal
+  81 |           >
+  82 |             {isDark ? 
+> 83 |           </button>
+     |            ^^^^^^^^
+  84 |
+  85 |           {user ? (
+  86 |             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Client Component Browser]
+    ./app/settings/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Client Component SSR]
+    ./app/settings/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:11
+Expression expected
+  81 |           >
+  82 |             {isDark ? 
+> 83 |           </button>
+     |           ^
+  84 |
+  85 |           {user ? (
+  86 |             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[36m[browser][39m ./components/layout/Navbar.tsx:83:12
+Unterminated regexp literal
+  81 |           >
+  82 |             {isDark ? 
+> 83 |           </button>
+     |            ^^^^^^^^
+  84 |
+  85 |           {user ? (
+  86 |             <>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/layout/Navbar.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Client Component Browser]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/layout/Navbar.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Client Component SSR]
+    ./components/layout/AppLayout.tsx [Server Component]
+    ./app/page.tsx [Server Component] 
+[31m    at Proxy.<anonymous> (https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[39m [2m(https://8b6a8343-92f9-495a-8a89-7b79db0f1327-00-32u0y57ricivi.kirk.replit.dev/__replco/static/devtools/injected.js:37:27)[22m
+[32m[1m✓[22m[39m Compiled in 111ms
+ GET / [32m200[39m in 241ms[2m (next.js: 68ms, proxy.ts: 23ms, application-code: 150ms)[22m
+ GET /api/auth/me [32m200[39m in 184ms[2m (next.js: 135ms, application-code: 49ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 191ms[2m (next.js: 90ms, application-code: 102ms)[22m
+[32m[1m✓[22m[39m Compiled in 309ms
+ GET / [32m200[39m in 212ms[2m (next.js: 95ms, proxy.ts: 64ms, application-code: 52ms)[22m
+ GET / [32m200[39m in 143ms[2m (next.js: 2ms, proxy.ts: 3ms, application-code: 137ms)[22m
+ GET /api/auth/me [32m200[39m in 75ms[2m (next.js: 36ms, application-code: 39ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 134ms[2m (next.js: 47ms, application-code: 87ms)[22m
+ GET /api/videos?page=1&limit=24&category=Gaming [32m200[39m in 37ms[2m (next.js: 2ms, application-code: 35ms)[22m
+ GET /settings [32m200[39m in 104ms[2m (next.js: 58ms, proxy.ts: 10ms, application-code: 35ms)[22m
+ GET / [32m200[39m in 40ms[2m (next.js: 6ms, proxy.ts: 5ms, application-code: 30ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 47ms[2m (next.js: 4ms, application-code: 43ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 11ms[2m (next.js: 1994µs, application-code: 9ms)[22m
+ GET /settings [32m200[39m in 27ms[2m (next.js: 3ms, proxy.ts: 5ms, application-code: 20ms)[22m
+ GET / [32m200[39m in 34ms[2m (next.js: 4ms, proxy.ts: 5ms, application-code: 26ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 28ms[2m (next.js: 3ms, application-code: 25ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 10ms[2m (next.js: 3ms, application-code: 7ms)[22m
+ GET /settings [32m200[39m in 48ms[2m (next.js: 11ms, proxy.ts: 9ms, application-code: 28ms)[22m
+ GET / [32m200[39m in 35ms[2m (next.js: 6ms, proxy.ts: 4ms, application-code: 26ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 42ms[2m (next.js: 3ms, application-code: 39ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 12ms[2m (next.js: 3ms, application-code: 9ms)[22m
+ GET /settings [32m200[39m in 42ms[2m (next.js: 3ms, proxy.ts: 8ms, application-code: 31ms)[22m
+ GET / [32m200[39m in 37ms[2m (next.js: 2ms, proxy.ts: 8ms, application-code: 27ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 22ms[2m (next.js: 2ms, application-code: 20ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 10ms[2m (next.js: 1931µs, application-code: 8ms)[22m
+ GET /settings [32m200[39m in 36ms[2m (next.js: 3ms, proxy.ts: 6ms, application-code: 27ms)[22m
+ GET / [32m200[39m in 51ms[2m (next.js: 11ms, proxy.ts: 4ms, application-code: 37ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 24ms[2m (next.js: 3ms, application-code: 21ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 21ms[2m (next.js: 4ms, application-code: 16ms)[22m
+[37m[1m○[22m[39m Compiling /upload ...
+ GET /upload [32m200[39m in 4.9s[2m (next.js: 4.8s, proxy.ts: 4ms, application-code: 27ms)[22m
+ GET /upload [32m200[39m in 27ms[2m (next.js: 4ms, proxy.ts: 8ms, application-code: 15ms)[22m
+[32m[1m✓[22m[39m Compiled in 391ms
+[32m[1m✓[22m[39m Compiled in 160ms
+[32m[1m✓[22m[39m Compiled in 281ms
+ GET /upload [32m200[39m in 372ms[2m (next.js: 221ms, proxy.ts: 80ms, application-code: 71ms)[22m
+ GET /upload [32m200[39m in 29ms[2m (next.js: 5ms, proxy.ts: 7ms, application-code: 16ms)[22m
+ GET /upload [32m200[39m in 26ms[2m (next.js: 3ms, proxy.ts: 4ms, application-code: 20ms)[22m
+ GET /upload [32m200[39m in 30ms[2m (next.js: 2ms, proxy.ts: 7ms, application-code: 21ms)[22m
+ GET /upload [32m200[39m in 28ms[2m (next.js: 2ms, proxy.ts: 3ms, application-code: 23ms)[22m
+ GET /upload [32m200[39m in 25ms[2m (next.js: 2ms, proxy.ts: 3ms, application-code: 19ms)[22m
+ GET /upload [32m200[39m in 23ms[2m (next.js: 2ms, proxy.ts: 3ms, application-code: 18ms)[22m
+ GET /upload [32m200[39m in 26ms[2m (next.js: 5ms, proxy.ts: 3ms, application-code: 18ms)[22m
+ GET /upload [32m200[39m in 33ms[2m (next.js: 5ms, proxy.ts: 6ms, application-code: 23ms)[22m
+ GET /upload [32m200[39m in 27ms[2m (next.js: 2ms, proxy.ts: 3ms, application-code: 22ms)[22m
+ GET /upload [32m200[39m in 25ms[2m (next.js: 4ms, proxy.ts: 3ms, application-code: 18ms)[22m
+ GET /upload [32m200[39m in 30ms[2m (next.js: 2ms, proxy.ts: 3ms, application-code: 24ms)[22m
+ GET /upload [32m200[39m in 39ms[2m (next.js: 3ms, proxy.ts: 4ms, application-code: 31ms)[22m
+ GET /upload [32m200[39m in 31ms[2m (next.js: 3ms, proxy.ts: 4ms, application-code: 25ms)[22m
+[32m[1m✓[22m[39m Compiled in 114ms
+[32m[1m✓[22m[39m Compiled in 173ms
+[32m[1m✓[22m[39m Compiled in 106ms
+[32m[1m✓[22m[39m Compiled in 136ms
+ POST /api/upload [32m200[39m in 75s[2m (next.js: 2.7s, application-code: 72s)[22m
+ POST /api/upload [33m400[39m in 41ms[2m (next.js: 4ms, application-code: 37ms)[22m
+[32m[1m✓[22m[39m Compiled in 480ms
+[32m[1m✓[22m[39m Compiled in 99ms
+ GET / [32m200[39m in 129ms[2m (next.js: 99ms, proxy.ts: 5ms, application-code: 26ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 233ms[2m (next.js: 204ms, application-code: 28ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 9ms[2m (next.js: 2ms, application-code: 7ms)[22m
+[32m[1m✓[22m[39m Compiled in 688ms
+[32m[1m✓[22m[39m Compiled in 544ms
+[32m[1m✓[22m[39m Compiled in 694ms
+[32m[1m✓[22m[39m Compiled in 643ms
+[32m[1m✓[22m[39m Compiled in 600ms
+[32m[1m✓[22m[39m Compiled in 290ms
+ GET /trending [32m200[39m in 167ms[2m (next.js: 126ms, proxy.ts: 9ms, application-code: 31ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 76ms[2m (next.js: 39ms, application-code: 37ms)[22m
+ GET /api/trending?limit=30 [32m200[39m in 10ms[2m (next.js: 2ms, application-code: 8ms)[22m
+ GET /settings [32m200[39m in 149ms[2m (next.js: 122ms, proxy.ts: 6ms, application-code: 21ms)[22m
+ GET / [32m200[39m in 26ms[2m (next.js: 4ms, proxy.ts: 3ms, application-code: 19ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 20ms[2m (next.js: 3ms, application-code: 18ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 29ms[2m (next.js: 9ms, application-code: 20ms)[22m
+ GET /settings [32m200[39m in 21ms[2m (next.js: 2ms, proxy.ts: 4ms, application-code: 15ms)[22m
+ GET / [32m200[39m in 31ms[2m (next.js: 5ms, proxy.ts: 7ms, application-code: 19ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 10ms[2m (next.js: 3ms, application-code: 7ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 14ms[2m (next.js: 1843µs, application-code: 12ms)[22m
+ GET / [32m200[39m in 857ms[2m (next.js: 26ms, proxy.ts: 12ms, application-code: 819ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 189ms[2m (next.js: 5ms, application-code: 184ms)[22m
+ GET /api/auth/me [32m200[39m in 181ms[2m (next.js: 134ms, application-code: 47ms)[22m
+ GET /settings [32m200[39m in 31ms[2m (next.js: 9ms, proxy.ts: 4ms, application-code: 18ms)[22m
+[37m[1m○[22m[39m Compiling /_not-found/page ...
+ GET /y [33m404[39m in 6.3s[2m (next.js: 6.3s, proxy.ts: 3ms, application-code: 45ms)[22m
+ GET / [32m200[39m in 38ms[2m (next.js: 4ms, proxy.ts: 13ms, application-code: 21ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 39ms[2m (next.js: 2ms, application-code: 37ms)[22m
+ GET /api/videos?page=1&limit=24 [32m200[39m in 11ms[2m (next.js: 2ms, application-code: 8ms)[22m
+ GET /upload [32m200[39m in 30ms[2m (next.js: 4ms, proxy.ts: 5ms, application-code: 21ms)[22m
+ POST /api/upload [32m200[39m in 74s[2m (next.js: 3ms, application-code: 74s)[22m
+ POST /api/upload [33m400[39m in 33ms[2m (next.js: 4ms, application-code: 28ms)[22m
+ POST /api/upload [32m200[39m in 78s[2m (next.js: 4ms, application-code: 78s)[22m
+ POST /api/upload [33m400[39m in 33ms[2m (next.js: 4ms, application-code: 29ms)[22m

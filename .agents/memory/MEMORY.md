@@ -1,0 +1,6 @@
+- [Prisma v7 client init](prisma-v7-init.md) — v7 requires @prisma/adapter-pg; no url in schema.prisma; use prisma.config.ts for CLI
+- [REPS platform stack](reps-stack.md) — Next.js 16 / Prisma v7 / PostgreSQL heliumdb; key quirks for this environment
+- [Light Mode FOUC Fix](light-mode-fouc.md) — Hard-coded `dark` class on `<html>` in layout.tsx blocks theme toggle; pre-hydration script must go inside `<body>` first child, not `<head>`.
+- [React 19 useRef typing](react19-useref.md) — React 19 useRef<T>() without initial value is a type error; always pass undefined explicitly: useRef<T | undefined>(undefined).
+- [REPS uploads middleware bug](reps-uploads-middleware.md) — proxy.ts matcher excluded /uploads/ causing static files to redirect to login; fix: add `uploads` to matcher exclusion list.
+- [REPS admin system](reps-admin-system.md) — Super Admin built; @REPs seeded via /api/admin/init POST (idempotent); schema push + server restart required after enum changes.

@@ -1,0 +1,20 @@
+The video uploads successfully now, but the uploaded videos DO NOT appear anywhere on the platform (not on the homepage grid, nor on the watch page). The profile dynamic counter shows that videos were uploaded, but the layout is not fetching or rendering the actual new local video files.
+
+Please debug and completely fix the video retrieval and state synchronization flow with these specific fixes:
+
+1. Dynamic Video Array / Local Database Sync:
+   - Check where the videos are being loaded from on the Homepage / Discover grid. If the app is using a hardcoded array of initial dummy videos (Mock Data), ensure that newly uploaded video metadata is permanently pushed/saved into that array or local session/file storage (like `videos.json` or state).
+   - Ensure that whenever a user uploads a video, its `title`, `category`, and critically, its direct URL (`videoUrl` pointing to the uploaded file path) are appended to the list of available videos.
+
+2. Correct Public Asset Routing for Local Media:
+   - Ensure the backend saves the video into a strictly accessible public directory (e.g., `public/uploads/`).
+   - The generated `videoUrl` saved in the list must be standard and properly accessible by the frontend HTML5 `<video>` tag (for example: `/uploads/your-video-name.mp4`). Remove any broken absolute OS paths like `C:/...` or `/tmp/...` that the browser cannot read.
+
+3. Frontend Grid Fetching Refactor:
+   - Update the Video Grid component (e.g., `Discover` or `Home` grid) to read directly from the dynamic local video state/API, instead of reading ONLY the hardcoded default items.
+   - When mapping over the videos, check if the video has a valid static thumbnail. If it's a newly uploaded local video without a thumbnail, automatically generate a clean, dark placeholder canvas with a video camera icon, or render the actual video frame as a preview so it doesn't appear as a blank space.
+
+4. Navigation Linkage:
+   - Ensure that clicking on any newly uploaded video card correctly routes the user to the watch page (e.g., `/watch?id=...` or `/watch/[id]`) and passes the correct `videoUrl` to the video player component so it plays successfully.
+
+Fix the state sync between the upload form and the home feed display so that uploaded videos appear immediately and beautifully on the dashboard.

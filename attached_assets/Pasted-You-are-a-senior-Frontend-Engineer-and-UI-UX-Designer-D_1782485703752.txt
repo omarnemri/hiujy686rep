@@ -1,0 +1,213 @@
+You are a senior Frontend Engineer and UI/UX Designer.
+
+Do NOT explain your plan.
+Do NOT ask for confirmation.
+Modify the existing project directly.
+
+Keep my branding, logo, and colors.
+Do NOT clone YouTube exactly.
+Instead, bring my website to the same level of quality and polish while keeping my own identity.
+
+========================================
+1. YOUTUBE AMBIENT MODE
+========================================
+
+Implement a dynamic ambient glow around the video player exactly like YouTube Ambient Mode.
+
+Requirements:
+
+- Extract the dominant colors from the currently playing video.
+- Create a soft blurred glow around the video.
+- The glow must update automatically as the video changes.
+- Use CSS blur + Canvas color extraction.
+- Smooth transitions.
+- High performance.
+- No FPS drops.
+- Keep my website colors while blending naturally with the video colors.
+
+========================================
+2. VIDEO INFORMATION
+========================================
+
+Move the video statistics into the description area like YouTube.
+
+Display:
+
+• Views
+• Upload date
+• Description
+• Links
+• Hashtags
+
+Example:
+
+2.8M views • Jun 26, 2026
+
+The description box should have:
+
+- rounded corners
+- the same dark background style as YouTube
+- identical spacing
+- Show More / Show Less button
+- smooth expand animation
+
+========================================
+3. PROFILE PICTURES
+========================================
+
+Make ALL profile pictures circular everywhere.
+
+Including:
+
+Home page
+
+Video cards
+
+Comments
+
+Search results
+
+Subscriptions
+
+Channel page
+
+Profile page
+
+Sidebar
+
+Notifications
+
+Everywhere.
+
+When a user uploads a new profile picture:
+
+Immediately update it everywhere automatically.
+
+No page should continue showing the old avatar.
+
+========================================
+4. HOME PAGE LAYOUT
+========================================
+
+Redesign the Home page video grid.
+
+The current cards are too large.
+
+Make them similar to YouTube.
+
+Requirements:
+
+- More videos visible on screen.
+- Perfect spacing.
+- Uniform card sizes.
+- Responsive grid.
+- Better alignment.
+- Desktop:
+    4–6 cards per row depending on screen size.
+- Tablet:
+    3 cards.
+- Mobile:
+    2 or 1 cards.
+
+Do NOT make giant thumbnails.
+
+========================================
+5. VIDEO CARDS
+========================================
+
+Improve every video card.
+
+Each card must include:
+
+Thumbnail
+
+Duration badge
+
+Rounded thumbnail
+
+Channel avatar
+
+Video title
+
+Channel name
+
+Verified badge
+
+Views
+
+Upload time
+
+Hover effects:
+
+- thumbnail zoom
+- shadow
+- slight lift animation
+- smooth transitions
+
+========================================
+6. CHANNEL PAGE
+========================================
+
+Improve the channel page.
+
+Use circular profile pictures.
+
+Improve spacing.
+
+Improve banner.
+
+Improve video grid.
+
+Professional tabs.
+
+Responsive layout.
+
+========================================
+7. GLOBAL CONSISTENCY
+========================================
+
+Every page must use the same design system.
+
+Same:
+
+spacing
+
+border radius
+
+avatar size
+
+typography
+
+buttons
+
+icons
+
+hover animations
+
+transitions
+
+========================================
+8. PERFORMANCE
+========================================
+
+Optimize everything.
+
+Reuse components.
+
+Avoid duplicate code.
+
+Maintain excellent performance.
+
+========================================
+IMPORTANT
+========================================
+
+Do not stop after implementing one feature.
+
+Implement ALL requested improvements.
+
+Inspect every affected page and component.
+
+Modify every required file.
+
+At the end provide a report listing every modified file and every completed improvement.

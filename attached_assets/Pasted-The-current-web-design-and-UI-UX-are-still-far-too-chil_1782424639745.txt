@@ -1,0 +1,28 @@
+The current web design and UI/UX are still far too childish, casual, and completely unpractical for a serious application. I need an absolute, radical, and complete overhaul of the entire visual identity and layout. Transform this into the absolute best, most breathtaking, ultra-premium B2B Enterprise SaaS platform possible—something that looks like a top-tier, world-class modern tech product (Vercel, Linear, or Apple enterprise level).
+
+Please completely refactor the Tailwind CSS, layouts, and components using these extreme premium guidelines:
+
+1. Radical Layout & Practicality Shift (B2B Focus):
+   - Strip away all childish proportions, oversized spacing, and useless elements. Make the interface hyper-efficient, practical, and data-dense yet clean.
+   - Implement generous, precise dashboard grid spacing (`gap-6` or `gap-8`) and structured padding to give it a high-end, executive feel.
+
+2. Masterclass Color Palette & Pure Corporate Dark Mode:
+   - Absolutely NO random, childish, or oversaturated neon colors anywhere.
+   - Replace all purple/violet tints with a highly sophisticated, deep neutral dark theme using Slate or Zinc tones (`bg-zinc-950` for background, `bg-zinc-900` for cards/sidebar, and `border-zinc-800/60` for fine dividers).
+   - Use a single, razor-sharp accent color (like a deep, refined Indigo `#4f46e5` or crisp corporate blue) ONLY for active navigation states, primary buttons, and critical metrics.
+
+3. Cutting-Edge Visual Effects (Advanced Ambient Glow & Micro-Glass):
+   - Ambient Video Glow: Implement a cinematic 'blur bleed' / 'ambient glow' behind all video thumbnails and active video containers. Use absolute-positioned pseudo-elements with low opacity and high blur (`blur-3xl opacity-15 transition-all duration-500`) that elegantly echo the video canvas lighting without being distracting.
+   - Premium Glassmorphism: Apply subtle, high-end transparency and backdrop blurs (`bg-zinc-900/75 backdrop-blur-md border-b border-zinc-800/50`) to the sticky Top Header and Sidebar for a fluid, premium desktop app feeling.
+
+4. Executive Component Refactoring:
+   - Sidebar: Make it hyper-minimalist and sharp. Active links must not use thick color blocks; instead, use a clean, precise left vertical line indicator (`border-l-2 border-indigo-500`) and a subtle typography weight shift.
+   - Video Cards & Grid: Enforce a strict, flawless 16:9 cinematic aspect ratio (`aspect-video`) for all thumbnails. The duration badge must be a tiny, sharp overlay in the bottom-right corner (`bg-black/70 backdrop-blur-sm text-zinc-300 text-[10px] tracking-wider px-1.5 py-0.5 rounded-sm`).
+   - Category Selector: Replace the bulky pill buttons with elegant, text-only tabs. Use a sharp, minimal bottom border underline (`border-b-2 border-indigo-500`) for the active state.
+   - Sleek Header & Search: Redesign the search bar into a thin, low-profile component with clear micro-padding, an integrated minimal icon, and sharp corporate borders.
+
+5. Borders & Radii (Mature Architecture):
+   - Eradicate all childish rounded corners and bulky capsule designs. Restrict all border-radii across the platform to sharp, elegant technical standards (`rounded-md` or `rounded-lg` maximum, between 6px to 8px).
+   - Use ultra-thin, low-contrast subtle borders for clean structural separation instead of heavy blocks.
+
+Do not make incremental changes. Completely transform the codebase's style to achieve the most jaw-dropping, professional, and beautiful B2B SaaS video dashboard ever built.

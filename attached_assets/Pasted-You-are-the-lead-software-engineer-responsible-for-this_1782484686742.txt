@@ -1,0 +1,201 @@
+You are the lead software engineer responsible for this project.
+
+Your ONLY priority is to completely repair the application before adding any new features.
+
+Do NOT explain your plan.
+Do NOT stop after one task.
+Do NOT ask for confirmation.
+
+Work continuously until the project is fully functional.
+
+==========================================
+PHASE 1 — FULL PROJECT INSPECTION
+==========================================
+
+Read the entire project.
+
+Inspect every:
+
+- page
+- component
+- layout
+- route
+- API
+- hook
+- context
+- utility
+- database connection
+- authentication flow
+- configuration
+- dependency
+
+Find every error.
+
+==========================================
+PHASE 2 — FIX EVERYTHING
+==========================================
+
+Many parts of the website are broken.
+
+Some pages no longer open.
+
+Some buttons do nothing.
+
+Some routes are broken.
+
+Some components are missing.
+
+Repair EVERYTHING.
+
+Fix:
+
+- Login page
+- Register page
+- Authentication
+- Navigation
+- Sidebar
+- Header
+- Search
+- Home page
+- Trending page
+- Explore page
+- Watch page
+- Upload page
+- Profile page
+- Channel page
+- Settings page
+- Video player
+- Comments
+- Likes
+- Subscriptions
+- Routing
+- Forms
+- Buttons
+- Icons
+- Images
+- API requests
+- Database queries
+- State management
+- Loading states
+- Error pages
+
+==========================================
+PHASE 3 — FIX BUILD ERRORS
+==========================================
+
+Resolve all:
+
+TypeScript errors
+
+React errors
+
+Vite errors
+
+Import errors
+
+Export errors
+
+Compilation errors
+
+Build errors
+
+Runtime errors
+
+Hydration issues
+
+Tailwind issues
+
+Missing dependencies
+
+Broken imports
+
+Broken exports
+
+Circular dependencies
+
+==========================================
+PHASE 4 — VERIFY
+==========================================
+
+Run the project.
+
+If it fails:
+
+Fix the error.
+
+Run again.
+
+Repeat until:
+
+✓ No build errors
+
+✓ No runtime errors
+
+✓ No console errors
+
+✓ No broken routes
+
+✓ No blank pages
+
+✓ No broken buttons
+
+✓ No infinite loading
+
+✓ Login works
+
+✓ Register works
+
+✓ Navigation works
+
+✓ Every page opens correctly
+
+==========================================
+PHASE 5 — CLEANUP
+==========================================
+
+Remove:
+
+dead code
+
+duplicate code
+
+unused imports
+
+unused files
+
+unused components
+
+Optimize the project structure.
+
+==========================================
+IMPORTANT
+==========================================
+
+DO NOT redesign the website yet.
+
+DO NOT add new features yet.
+
+DO NOT change my branding.
+
+DO NOT change my colors.
+
+DO NOT modify the UI unless necessary to fix a bug.
+
+The ONLY objective is to restore the website to a stable, fully working state.
+
+When the entire application is working correctly, stop.
+
+Then provide a complete report containing:
+
+1. Every bug found.
+2. Every bug fixed.
+3. Every file modified.
+4. Every dependency installed or removed.
+5. Confirmation that:
+   - Login works.
+   - Register works.
+   - All pages open correctly.
+   - The project builds successfully.
+   - The application runs without errors.
+
+Do not finish until every critical issue has been fixed.
